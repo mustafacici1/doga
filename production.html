@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html class="dark" lang="tr">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Üretim - Doğa Kalorifer Kazan</title>
+<meta name="description" content="Doğa Kalorifer Kazan üretim tesisi - En ileri CNC, kaynak ve kalite kontrol sistemleri."/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="shared.css"/>
+<script id="tailwind-config">
+  tailwind.config={darkMode:"class",theme:{extend:{colors:{"tertiary":"#bcc7dd","on-background":"#dbe2f9","on-secondary":"#680017","secondary-fixed":"#ffdada","surface-dim":"#0b1323","on-primary-container":"#7583a3","error-container":"#93000a","on-secondary-fixed-variant":"#881c2b","secondary-fixed-dim":"#ffb3b4","secondary":"#ffb3b4","on-surface":"#dbe2f9","primary-fixed":"#d8e2ff","inverse-surface":"#dbe2f9","surface-bright":"#31394b","inverse-on-surface":"#293042","surface-container-highest":"#2d3546","surface-container":"#181f30","on-tertiary-fixed":"#111c2c","on-error-container":"#ffdad6","on-surface-variant":"#c5c6ce","inverse-primary":"#505e7d","on-secondary-fixed":"#40000b","on-tertiary-container":"#788498","error":"#ffb4ab","tertiary-fixed":"#d8e3fa","surface":"#0b1323","surface-container-low":"#141b2c","tertiary-fixed-dim":"#bcc7dd","outline-variant":"#44474d","on-error":"#690005","on-secondary-container":"#ff9da1","on-tertiary":"#263142","on-tertiary-fixed-variant":"#3c475a","background":"#0b1323","primary":"#b8c6ea","outline":"#8f9098","surface-tint":"#b8c6ea","surface-variant":"#2d3546","secondary-container":"#8b1e2d","on-primary-fixed-variant":"#384764","on-primary-fixed":"#0b1b36","on-primary":"#22304c","surface-container-lowest":"#060e1e","primary-container":"#0a1a35","primary-fixed-dim":"#b8c6ea","surface-container-high":"#222a3b","tertiary-container":"#101b2c"},borderRadius:{"DEFAULT":"0.125rem","lg":"0.25rem","xl":"0.5rem","full":"0.75rem"},spacing:{"margin-desktop":"64px","margin-mobile":"20px","gutter":"24px","unit":"8px","container-max":"1440px"},fontFamily:{"headline-lg-mobile":["Montserrat"],"display-lg":["Montserrat"],"body-lg":["Inter"],"label-sm":["Inter"],"headline-lg":["Montserrat"],"headline-md":["Montserrat"],"body-md":["Inter"]},fontSize:{"headline-lg-mobile":["32px",{"lineHeight":"40px","fontWeight":"700"}],"display-lg":["64px",{"lineHeight":"72px","letterSpacing":"-0.02em","fontWeight":"800"}],"body-lg":["18px",{"lineHeight":"28px","fontWeight":"400"}],"label-sm":["12px",{"lineHeight":"16px","letterSpacing":"0.05em","fontWeight":"600"}],"headline-lg":["40px",{"lineHeight":"48px","letterSpacing":"-0.01em","fontWeight":"700"}],"headline-md":["24px",{"lineHeight":"32px","fontWeight":"600"}],"body-md":["16px",{"lineHeight":"24px","fontWeight":"400"}]}}}}
+</script>
+</head>
+<body class="bg-background text-on-background antialiased min-h-screen flex flex-col selection:bg-secondary-container selection:text-on-surface overflow-x-hidden">
+
+<div id="mobile-overlay" class="fixed inset-0 bg-black/60 z-40 backdrop-blur-sm" onclick="closeMobileMenu()"></div>
+<div id="mobile-menu" class="fixed top-0 right-0 h-full w-80 z-50 bg-surface-container-lowest border-l border-outline-variant/30 flex flex-col">
+  <div class="flex justify-between items-center p-6 border-b border-outline-variant/30">
+    <span class="font-headline-md text-headline-md font-bold text-on-surface">Menü</span>
+    <button onclick="closeMobileMenu()" class="text-on-surface-variant hover:text-on-surface transition-colors"><span class="material-symbols-outlined">close</span></button>
+  </div>
+  <nav class="flex flex-col p-6 gap-2 flex-grow">
+    <a href="index.html" class="mobile-nav-link text-on-surface-variant font-medium font-label-sm text-label-sm uppercase py-3 px-4 rounded hover:bg-surface-container hover:text-primary transition-all" data-tr="Ana Sayfa" data-en="Home">Ana Sayfa</a>
+    <a href="products.html" class="mobile-nav-link text-on-surface-variant font-medium font-label-sm text-label-sm uppercase py-3 px-4 rounded hover:bg-surface-container hover:text-primary transition-all" data-tr="Ürünler" data-en="Products">Ürünler</a>
+    <a href="production.html" class="mobile-nav-link text-primary font-bold font-label-sm text-label-sm uppercase py-3 px-4 rounded bg-secondary-container/20 border border-secondary-container/40" data-tr="Üretim" data-en="Production">Üretim</a>
+    <a href="about.html" class="mobile-nav-link text-on-surface-variant font-medium font-label-sm text-label-sm uppercase py-3 px-4 rounded hover:bg-surface-container hover:text-primary transition-all" data-tr="Hakkımızda" data-en="About Us">Hakkımızda</a>
+    <a href="references.html" class="mobile-nav-link text-on-surface-variant font-medium font-label-sm text-label-sm uppercase py-3 px-4 rounded hover:bg-surface-container hover:text-primary transition-all" data-tr="Referanslar" data-en="References">Referanslar</a>
+    <a href="index.html#contact" class="mobile-nav-link text-on-surface-variant font-medium font-label-sm text-label-sm uppercase py-3 px-4 rounded hover:bg-surface-container hover:text-primary transition-all" data-tr="İletişim" data-en="Contact">İletişim</a>
+  </nav>
+  <div class="p-6 border-t border-outline-variant/30 flex flex-col gap-3">
+    <div class="flex gap-2">
+      <button onclick="setLang('tr')" id="mobile-lang-tr" class="lang-btn flex-1 justify-center active"><span class="flag">🇹🇷</span><span class="font-label-sm text-label-sm text-on-surface">TR</span></button>
+      <button onclick="setLang('en')" id="mobile-lang-en" class="lang-btn flex-1 justify-center"><span class="flag">🇬🇧</span><span class="font-label-sm text-label-sm text-on-surface">EN</span></button>
+    </div>
+    <button class="btn-primary text-white font-label-sm text-label-sm uppercase px-6 py-3 rounded w-full i18n" data-tr="Teklif Al" data-en="Get Quote">Teklif Al</button>
+  </div>
+</div>
+
+<nav class="fixed top-0 w-full z-30 bg-surface/80 backdrop-blur-xl border-b border-outline-variant/30" id="navbar">
+  <div class="flex justify-between items-center px-5 md:px-16 py-4 max-w-[1440px] mx-auto">
+    <a href="index.html" class="flex items-center gap-2 group">
+      <div class="w-9 h-9 bg-secondary-container rounded flex items-center justify-center group-hover:shadow-[0_0_15px_rgba(139,30,45,0.5)] transition-all"><span class="material-symbols-outlined text-secondary icon-filled text-[20px]">local_fire_department</span></div>
+      <span class="font-headline-md text-headline-md font-bold tracking-tighter text-on-surface">Doğa <span class="text-secondary">Kalorifer</span></span>
+    </a>
+    <ul class="hidden md:flex gap-8 items-center">
+      <li><a href="index.html" class="nav-link text-on-surface-variant font-medium font-label-sm text-label-sm uppercase hover:text-primary transition-colors i18n" data-tr="Ana Sayfa" data-en="Home">Ana Sayfa</a></li>
+      <li><a href="products.html" class="nav-link text-on-surface-variant font-medium font-label-sm text-label-sm uppercase hover:text-primary transition-colors i18n" data-tr="Ürünler" data-en="Products">Ürünler</a></li>
+      <li><a href="production.html" class="nav-link active text-primary font-bold font-label-sm text-label-sm uppercase i18n" data-tr="Üretim" data-en="Production">Üretim</a></li>
+      <li><a href="about.html" class="nav-link text-on-surface-variant font-medium font-label-sm text-label-sm uppercase hover:text-primary transition-colors i18n" data-tr="Hakkımızda" data-en="About">Hakkımızda</a></li>
+      <li><a href="references.html" class="nav-link text-on-surface-variant font-medium font-label-sm text-label-sm uppercase hover:text-primary transition-colors i18n" data-tr="Referanslar" data-en="References">Referanslar</a></li>
+      <li><a href="index.html#contact" class="nav-link text-on-surface-variant font-medium font-label-sm text-label-sm uppercase hover:text-primary transition-colors i18n" data-tr="İletişim" data-en="Contact">İletişim</a></li>
+    </ul>
+    <div class="hidden md:flex items-center gap-3">
+      <div class="flex items-center gap-1 bg-surface-container/60 rounded-lg p-1 border border-outline-variant/30">
+        <button onclick="setLang('tr')" id="lang-tr" class="lang-btn active"><span class="flag">🇹🇷</span><span class="font-label-sm text-label-sm text-on-surface text-[11px]">TR</span></button>
+        <button onclick="setLang('en')" id="lang-en" class="lang-btn"><span class="flag">🇬🇧</span><span class="font-label-sm text-label-sm text-on-surface text-[11px]">EN</span></button>
+      </div>
+      <button class="btn-primary text-white font-label-sm text-label-sm uppercase px-6 py-2.5 rounded i18n" data-tr="Teklif Al" data-en="Get Quote">Teklif Al</button>
+    </div>
+    <button class="md:hidden text-on-surface p-2 hover:text-secondary transition-colors" onclick="openMobileMenu()"><span class="material-symbols-outlined">menu</span></button>
+  </div>
+</nav>
+
+<main class="flex-grow flex flex-col pt-[72px]">
+
+  <!-- HERO -->
+  <section class="relative min-h-[600px] md:min-h-[700px] flex items-center justify-center px-5 md:px-16 overflow-hidden mb-0">
+    <div class="absolute inset-0 z-0 overflow-hidden rounded-none border-b border-outline-variant/20">
+      <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCU4eWVh3aSSm1R_aJnsmN2FFFj1vZsXth_nrk6gnTX437O4Haxehd4VWKVqOzOhT-g_7PgSpjztWfw6zfO4pdc97iRWLTL37JtvF2PhZv-r0MWxVGLSTVwh36HL5JgTRd1a1K8mgYv3Q9TIjaKkNHjwkxrxonbIAPXowSkDsMeG_553cOOP4cKjXAilv_E0LDXDtPJBQ9CKAbq0AvEUGEopyfHEKOIDU075plYY2kOSMjOpDFhtCbrwBloXWu4yIVxSVEtt7RwQa0X"
+        alt="Factory Floor" class="w-full h-full object-cover opacity-35"/>
+      <div class="absolute inset-0 bg-gradient-to-t from-background via-background/70 to-transparent"></div>
+      <div class="absolute inset-0 bg-gradient-to-r from-[#060e1e]/80 via-transparent to-[#060e1e]/60"></div>
+      <div class="absolute inset-0" style="background:radial-gradient(ellipse at 50% 80%, rgba(139,30,45,0.2) 0%, transparent 60%);"></div>
+    </div>
+
+    <div class="relative z-10 text-center max-w-4xl mx-auto py-20">
+      <div class="inline-flex items-center gap-2 glass-panel px-4 py-2 rounded-full mb-8 animate-fade-up">
+        <span class="w-2 h-2 bg-secondary rounded-full animate-pulse-glow"></span>
+        <span class="font-label-sm text-label-sm text-secondary uppercase tracking-widest i18n" data-tr="Tesis Durumu: Aktif" data-en="Facility Status: Active">Tesis Durumu: Aktif</span>
+      </div>
+      <h1 class="font-display-lg text-headline-lg-mobile md:text-display-lg text-on-surface mb-6 animate-fade-up delay-100">
+        <span class="i18n" data-tr="HASSASİYETLE" data-en="PRECISION">HASSASİYETLE</span><br/>
+        <span class="text-primary i18n" data-tr="MÜHENDİSLENDİ." data-en="ENGINEERED.">MÜHENDİSLENDİ.</span>
+      </h1>
+      <p class="font-body-lg text-body-lg text-on-surface-variant mb-10 max-w-2xl mx-auto animate-fade-up delay-200 i18n"
+        data-tr="Üretim kapasitemizin çekirdeğine girin. Eşsiz dayanıklılıkta endüstriyel ısıtma çözümleri üretmek için gelişmiş otomasyon sistemleri ve titiz metalurjik protokoller kullanıyoruz."
+        data-en="Step inside the core of our manufacturing capabilities. We deploy advanced automated systems and rigorous metallurgical protocols to forge industrial heating solutions of unparalleled durability.">
+        Üretim kapasitemizin çekirdeğine girin. Eşsiz dayanıklılıkta endüstriyel ısıtma çözümleri üretmek için gelişmiş otomasyon sistemleri ve titiz metalurjik protokoller kullanıyoruz.
+      </p>
+      <div class="flex flex-col sm:flex-row justify-center gap-4 animate-fade-up delay-300">
+        <a href="#capabilities" class="btn-primary text-white font-label-sm text-label-sm uppercase px-8 py-4 rounded flex items-center justify-center gap-2">
+          <span class="i18n" data-tr="SİSTEMLERİ KEŞFET" data-en="EXPLORE SYSTEMS">SİSTEMLERİ KEŞFET</span>
+          <span class="material-symbols-outlined text-[20px]">arrow_downward</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section class="border-y border-outline-variant/30 bg-surface-container-lowest py-16 px-5 md:px-16">
+    <div class="max-w-[1440px] mx-auto">
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-8 divide-x divide-outline-variant/20">
+        <div class="text-center reveal">
+          <div class="font-display-lg text-display-lg text-on-surface mb-2">12k</div>
+          <div class="font-label-sm text-label-sm text-primary uppercase tracking-widest i18n" data-tr="m² Tesis" data-en="Sqm Facility">m² Tesis</div>
+        </div>
+        <div class="text-center reveal delay-100">
+          <div class="font-display-lg text-display-lg text-on-surface mb-2">ISO</div>
+          <div class="font-label-sm text-label-sm text-primary uppercase tracking-widest">9001:2015</div>
+        </div>
+        <div class="text-center reveal delay-200">
+          <div class="font-display-lg text-display-lg text-on-surface mb-2">100%</div>
+          <div class="font-label-sm text-label-sm text-primary uppercase tracking-widest i18n" data-tr="NDT Kontrol" data-en="NDT Inspected">NDT Kontrol</div>
+        </div>
+        <div class="text-center reveal delay-300">
+          <div class="font-display-lg text-display-lg text-on-surface mb-2">24/7</div>
+          <div class="font-label-sm text-label-sm text-primary uppercase tracking-widest i18n" data-tr="Üretim Döngüsü" data-en="Production Cycle">Üretim Döngüsü</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CAPABILITIES BENTO -->
+  <section id="capabilities" class="py-24 px-5 md:px-16 max-w-[1440px] mx-auto w-full">
+    <div class="mb-16 border-l-4 border-secondary pl-6 reveal">
+      <h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-surface mb-2 i18n" data-tr="ÜRETİM MATRİSİ" data-en="FABRICATION MATRIX">ÜRETİM MATRİSİ</h2>
+      <p class="font-body-md text-body-md text-primary max-w-xl i18n" data-tr="Üretim döngümüzü yönlendiren son teknoloji makineler." data-en="State-of-the-art machinery driving our production cycle.">Üretim döngümüzü yönlendiren son teknoloji makineler.</p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-12 gap-6">
+
+      <!-- Welding - Large -->
+      <div class="md:col-span-8 glass-card rounded-xl overflow-hidden relative group reveal flex flex-col justify-end p-8 border border-outline-variant/50 hover:border-secondary transition-colors duration-500" style="min-height:300px;">
+        <div class="absolute inset-0 z-0">
+          <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCdYYIx90DGptMoyzRPscUg4LZ1vL6YNYoVwI_CCPzBCTyqP61T-aArazC-aXhoKUTb9mb8UyL9yeFZtdEmWX8sd-LBW9PT4Qc7kIF2i_tMUhr_TxblM3at6n5lpvttGTq8YnfzMvijBkmsXFrcTW6lgEVTxPTaEVdW3JXlw33UvMiAU3pL9aPyADQzL27KOjPgYjNQroSZB0lgMPou-oCoHwiK9fUsoZmvJeD5dwe_DkpWntbZaBlJg0E9ff-06DCvLCZah8Bcvwrb"
+            alt="Welding" class="w-full h-full object-cover opacity-50 group-hover:scale-105 transition-transform duration-700"/>
+          <div class="absolute inset-0 bg-gradient-to-t from-primary-container via-transparent to-transparent opacity-90"></div>
+        </div>
+        <div class="relative z-10">
+          <div class="flex items-center gap-3 mb-4">
+            <span class="material-symbols-outlined text-secondary icon-filled">electric_bolt</span>
+            <h3 class="font-headline-md text-headline-md text-on-surface i18n" data-tr="Otomatik Daldırmalı Ark Kaynağı" data-en="Automated Submerged Arc Welding">Otomatik Daldırmalı Ark Kaynağı</h3>
+          </div>
+          <p class="font-body-md text-body-md text-on-surface-variant max-w-lg i18n"
+            data-tr="Bilgisayar kontrollü ağır hizmet ark sistemleri, yüksek basınçlı kaplar için kusursuz derin nüfuziyetli dikişler sağlar."
+            data-en="Computer-controlled heavy-duty arc systems ensuring flawless, deep-penetration seams for high-pressure containment vessels.">
+            Bilgisayar kontrollü ağır hizmet ark sistemleri, yüksek basınçlı kaplar için kusursuz derin nüfuziyetli dikişler sağlar.
+          </p>
+        </div>
+      </div>
+
+      <!-- CNC -->
+      <div class="md:col-span-4 glass-card rounded-xl overflow-hidden relative group reveal delay-100 flex flex-col justify-between p-8" style="min-height:300px;">
+        <div class="flex justify-between items-start">
+          <span class="material-symbols-outlined text-primary text-[32px] icon-filled">precision_manufacturing</span>
+          <span class="font-label-sm text-label-sm text-secondary bg-secondary-container/30 px-2 py-1 rounded">0.1mm</span>
+        </div>
+        <div>
+          <h3 class="font-headline-md text-headline-md text-on-surface mb-2 i18n" data-tr="CNC Plazma Kesim" data-en="CNC Plasma Cutting">CNC Plazma Kesim</h3>
+          <p class="font-body-md text-body-md text-on-surface-variant i18n"
+            data-tr="Mutlak geometrik doğrulukla kalın karbon çeliği plakasını kesen yüksek tanımlı plazma dizileri."
+            data-en="High-definition plasma arrays slicing through thick carbon steel plate with absolute geometric accuracy.">
+            Mutlak geometrik doğrulukla kalın karbon çeliği plakasını kesen yüksek tanımlı plazma dizileri.
+          </p>
+        </div>
+      </div>
+
+      <!-- Metallurgical Lab -->
+      <div class="md:col-span-4 glass-card rounded-xl overflow-hidden relative group reveal flex flex-col justify-between p-8" style="min-height:300px;">
+        <div class="flex justify-between items-start">
+          <span class="material-symbols-outlined text-primary text-[32px] icon-filled">science</span>
+          <span class="font-label-sm text-label-sm text-primary bg-primary/10 px-2 py-1 rounded">NDT</span>
+        </div>
+        <div>
+          <h3 class="font-headline-md text-headline-md text-on-surface mb-2 i18n" data-tr="Metalurji Laboratuvarı" data-en="Metallurgical Lab">Metalurji Laboratuvarı</h3>
+          <p class="font-body-md text-body-md text-on-surface-variant i18n"
+            data-tr="Her kaynağın yapısal bütünlüğünü doğrulamak için tahribatsız test (NDT), ultrason ve X-ray analizi."
+            data-en="Non-destructive testing (NDT), ultrasound, and X-ray analysis to verify the structural integrity of every weld.">
+            Her kaynağın yapısal bütünlüğünü doğrulamak için tahribatsız test (NDT), ultrason ve X-ray analizi.
+          </p>
+        </div>
+      </div>
+
+      <!-- Hydrostatic Testing - Large -->
+      <div class="md:col-span-8 glass-card rounded-xl overflow-hidden relative group reveal delay-100 flex flex-col justify-end p-8 border border-outline-variant/50 hover:border-primary transition-colors duration-500" style="min-height:300px;">
+        <div class="absolute inset-0 z-0 bg-surface-container-lowest">
+          <div class="absolute inset-0 opacity-10" style="background-image:radial-gradient(circle at 2px 2px, white 1px, transparent 0);background-size:24px 24px;"></div>
+          <div class="absolute inset-0 bg-gradient-to-r from-primary-container to-transparent opacity-80"></div>
+        </div>
+        <div class="relative z-10 flex flex-col md:flex-row md:items-end justify-between gap-6">
+          <div class="max-w-md">
+            <div class="flex items-center gap-3 mb-4">
+              <span class="material-symbols-outlined text-primary icon-filled">speed</span>
+              <h3 class="font-headline-md text-headline-md text-on-surface i18n" data-tr="Hidrostatik Basınç Testi" data-en="Hydrostatic Pressure Testing">Hidrostatik Basınç Testi</h3>
+            </div>
+            <p class="font-body-md text-body-md text-on-surface-variant i18n"
+              data-tr="Her kazan, sahadaki güvenilirliği garanti etmek için operasyonel limitleri aşan aşırı basınç stres testlerine tabi tutulur."
+              data-en="Every boiler undergoes extreme pressure stress tests, exceeding operational limits to guarantee fail-safe reliability in the field.">
+              Her kazan, sahadaki güvenilirliği garanti etmek için operasyonel limitleri aşan aşırı basınç stres testlerine tabi tutulur.
+            </p>
+          </div>
+          <div class="bg-surface-container-high p-4 rounded border border-outline-variant/30 flex items-center gap-4">
+            <div class="text-right">
+              <div class="font-label-sm text-label-sm text-on-surface-variant uppercase i18n" data-tr="Test Aralığı" data-en="Test Range">Test Aralığı</div>
+              <div class="font-headline-md text-headline-md text-secondary">150% M.A.W.P.</div>
+            </div>
+            <span class="material-symbols-outlined text-[40px] text-primary icon-filled">analytics</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- PROCESS TIMELINE -->
+  <section class="py-24 bg-surface-container-low border-y border-outline-variant/20 px-5 md:px-16">
+    <div class="max-w-[1440px] mx-auto">
+      <div class="mb-16 reveal">
+        <div class="flex items-center gap-4 mb-4">
+          <div class="w-12 h-0.5 bg-secondary"></div>
+          <span class="font-label-sm text-label-sm text-secondary uppercase tracking-widest i18n" data-tr="Üretim Süreci" data-en="Production Process">Üretim Süreci</span>
+        </div>
+        <h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-surface i18n"
+          data-tr="Ham Çelikten Teslimata" data-en="From Raw Steel to Delivery">Ham Çelikten Teslimata</h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-5 gap-6">
+        <!-- Step 1 -->
+        <div class="feature-card rounded-xl p-6 text-center reveal">
+          <div class="w-10 h-10 rounded-full bg-secondary-container border border-secondary/40 flex items-center justify-center mx-auto mb-4">
+            <span class="font-headline-md text-headline-md font-black text-secondary">1</span>
+          </div>
+          <div class="feature-icon mx-auto mb-4">
+            <span class="material-symbols-outlined text-secondary icon-filled">inventory_2</span>
+          </div>
+          <h3 class="font-headline-md text-headline-md text-on-surface mb-2 i18n" data-tr="Malzeme" data-en="Materials">Malzeme</h3>
+          <p class="font-body-md text-body-md text-on-surface-variant text-sm i18n" data-tr="Sertifikalı çelik plaka seçimi ve giriş kalite kontrolü" data-en="Certified steel plate selection and incoming quality control">Sertifikalı çelik plaka seçimi ve giriş kalite kontrolü</p>
+        </div>
+
+        <!-- Arrow -->
+        <div class="hidden md:flex items-center justify-center">
+          <span class="material-symbols-outlined text-secondary text-[32px] icon-filled">arrow_forward</span>
+        </div>
+
+        <!-- Step 2 -->
+        <div class="feature-card rounded-xl p-6 text-center reveal delay-100">
+          <div class="w-10 h-10 rounded-full bg-secondary-container border border-secondary/40 flex items-center justify-center mx-auto mb-4">
+            <span class="font-headline-md text-headline-md font-black text-secondary">2</span>
+          </div>
+          <div class="feature-icon mx-auto mb-4">
+            <span class="material-symbols-outlined text-secondary icon-filled">precision_manufacturing</span>
+          </div>
+          <h3 class="font-headline-md text-headline-md text-on-surface mb-2 i18n" data-tr="Kesim" data-en="Cutting">Kesim</h3>
+          <p class="font-body-md text-body-md text-on-surface-variant text-sm i18n" data-tr="CNC plazma ve lazer ile 0.1mm hassasiyette kesim" data-en="CNC plasma and laser cutting at 0.1mm precision">CNC plazma ve lazer ile 0.1mm hassasiyette kesim</p>
+        </div>
+
+        <!-- Hidden arrow for step 3 -->
+        <div class="hidden md:flex items-center justify-center">
+          <span class="material-symbols-outlined text-secondary text-[32px] icon-filled">arrow_forward</span>
+        </div>
+
+        <!-- Step 3 -->
+        <div class="feature-card rounded-xl p-6 text-center reveal delay-200">
+          <div class="w-10 h-10 rounded-full bg-secondary-container border border-secondary/40 flex items-center justify-center mx-auto mb-4">
+            <span class="font-headline-md text-headline-md font-black text-secondary">3</span>
+          </div>
+          <div class="feature-icon mx-auto mb-4">
+            <span class="material-symbols-outlined text-secondary icon-filled">electric_bolt</span>
+          </div>
+          <h3 class="font-headline-md text-headline-md text-on-surface mb-2 i18n" data-tr="Kaynak" data-en="Welding">Kaynak</h3>
+          <p class="font-body-md text-body-md text-on-surface-variant text-sm i18n" data-tr="Otomatik SAW ile yüksek nüfuziyetli kaynak" data-en="Automatic SAW with high-penetration welding">Otomatik SAW ile yüksek nüfuziyetli kaynak</p>
+        </div>
+      </div>
+
+      <!-- Second row -->
+      <div class="grid grid-cols-1 md:grid-cols-5 gap-6 mt-6">
+        <div class="feature-card rounded-xl p-6 text-center reveal">
+          <div class="w-10 h-10 rounded-full bg-secondary-container border border-secondary/40 flex items-center justify-center mx-auto mb-4">
+            <span class="font-headline-md text-headline-md font-black text-secondary">4</span>
+          </div>
+          <div class="feature-icon mx-auto mb-4">
+            <span class="material-symbols-outlined text-secondary icon-filled">science</span>
+          </div>
+          <h3 class="font-headline-md text-headline-md text-on-surface mb-2 i18n" data-tr="Test" data-en="Testing">Test</h3>
+          <p class="font-body-md text-body-md text-on-surface-variant text-sm i18n" data-tr="NDT, X-ray ve hidrostatik basınç testi" data-en="NDT, X-ray and hydrostatic pressure testing">NDT, X-ray ve hidrostatik basınç testi</p>
+        </div>
+
+        <div class="hidden md:flex items-center justify-center">
+          <span class="material-symbols-outlined text-secondary text-[32px] icon-filled">arrow_forward</span>
+        </div>
+
+        <div class="feature-card rounded-xl p-6 text-center reveal delay-100">
+          <div class="w-10 h-10 rounded-full bg-secondary-container border border-secondary/40 flex items-center justify-center mx-auto mb-4">
+            <span class="font-headline-md text-headline-md font-black text-secondary">5</span>
+          </div>
+          <div class="feature-icon mx-auto mb-4">
+            <span class="material-symbols-outlined text-secondary icon-filled">local_shipping</span>
+          </div>
+          <h3 class="font-headline-md text-headline-md text-on-surface mb-2 i18n" data-tr="Teslimat" data-en="Delivery">Teslimat</h3>
+          <p class="font-body-md text-body-md text-on-surface-variant text-sm i18n" data-tr="Sertifikalı paketleme ve global lojistik" data-en="Certified packaging and global logistics">Sertifikalı paketleme ve global lojistik</p>
+        </div>
+
+        <div class="md:col-span-2 flex items-center">
+          <div class="glass-card rounded-xl p-6 w-full border border-secondary-container/40">
+            <div class="flex items-center gap-3 mb-2">
+              <div class="w-3 h-3 rounded-full bg-secondary animate-pulse"></div>
+              <span class="font-label-sm text-label-sm text-secondary uppercase tracking-widest i18n" data-tr="Garanti" data-en="Guarantee">Garanti</span>
+            </div>
+            <p class="font-body-md text-body-md text-on-surface-variant i18n" data-tr="Her sistem CE, PED ve ISO 9001:2015 sertifikalı olarak teslim edilir." data-en="Every system is delivered with CE, PED and ISO 9001:2015 certification.">Her sistem CE, PED ve ISO 9001:2015 sertifikalı olarak teslim edilir.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="w-full pt-16 pb-8 bg-surface-container-lowest border-t border-secondary-container/20">
+  <div class="max-w-[1440px] mx-auto px-5 md:px-16">
+    <div class="grid grid-cols-1 md:grid-cols-4 gap-10 mb-12">
+      <div class="md:col-span-2">
+        <div class="flex items-center gap-2 mb-4"><div class="w-9 h-9 bg-secondary-container rounded flex items-center justify-center"><span class="material-symbols-outlined text-secondary icon-filled text-[20px]">local_fire_department</span></div><span class="font-headline-md text-headline-md font-black text-on-surface">Doğa Kalorifer Kazan</span></div>
+        <p class="font-body-md text-body-md text-on-surface-variant max-w-xs i18n" data-tr="Mühendislik Gücü." data-en="Engineering Force.">Mühendislik Gücü.</p>
+      </div>
+      <div>
+        <h4 class="font-label-sm text-label-sm text-on-surface uppercase tracking-widest mb-4 i18n" data-tr="Sayfalar" data-en="Pages">Sayfalar</h4>
+        <div class="flex flex-col gap-3">
+          <a href="index.html" class="font-body-md text-body-md text-on-surface-variant hover:text-secondary transition-colors i18n" data-tr="Ana Sayfa" data-en="Home">Ana Sayfa</a>
+          <a href="products.html" class="font-body-md text-body-md text-on-surface-variant hover:text-secondary transition-colors i18n" data-tr="Ürünler" data-en="Products">Ürünler</a>
+          <a href="about.html" class="font-body-md text-body-md text-on-surface-variant hover:text-secondary transition-colors i18n" data-tr="Hakkımızda" data-en="About">Hakkımızda</a>
+          <a href="references.html" class="font-body-md text-body-md text-on-surface-variant hover:text-secondary transition-colors i18n" data-tr="Referanslar" data-en="References">Referanslar</a>
+        </div>
+      </div>
+      <div>
+        <h4 class="font-label-sm text-label-sm text-on-surface uppercase tracking-widest mb-4 i18n" data-tr="Yasal" data-en="Legal">Yasal</h4>
+        <div class="flex flex-col gap-3">
+          <a href="#" class="font-body-md text-body-md text-on-surface-variant hover:text-secondary transition-colors i18n" data-tr="ISO Sertifikaları" data-en="ISO Certificates">ISO Sertifikaları</a>
+          <a href="#" class="font-body-md text-body-md text-on-surface-variant hover:text-secondary transition-colors i18n" data-tr="Kalite Politikası" data-en="Quality Policy">Kalite Politikası</a>
+        </div>
+      </div>
+    </div>
+    <div class="border-t border-outline-variant/20 pt-8"><p class="font-label-sm text-label-sm text-on-surface-variant/60 i18n" data-tr="© 2024 Doğa Kalorifer Kazan. Tüm hakları saklıdır." data-en="© 2024 Doğa Kalorifer Kazan. All rights reserved.">© 2024 Doğa Kalorifer Kazan. Tüm hakları saklıdır.</p></div>
+  </div>
+</footer>
+
+<div class="fixed bottom-8 right-6 z-50 flex flex-col gap-3 items-end">
+  <a href="https://wa.me/905550000000" target="_blank" class="bg-surface-container-high text-on-surface rounded-full p-4 border border-outline-variant/50 hover:bg-secondary-container hover:scale-110 transition-all duration-300 flex items-center justify-center shadow-lg"><span class="material-symbols-outlined icon-filled">chat</span></a>
+  <a href="tel:+905550000000" class="bg-surface-container-high text-on-surface rounded-full p-4 border border-outline-variant/50 hover:bg-secondary-container hover:scale-110 transition-all duration-300 flex items-center justify-center shadow-lg"><span class="material-symbols-outlined icon-filled">call</span></a>
+  <button onclick="window.scrollTo({top:0,behavior:'smooth'})" class="bg-secondary-container text-on-surface rounded-full p-4 hover:scale-110 transition-all duration-300 flex items-center justify-center shadow-lg"><span class="material-symbols-outlined icon-filled">arrow_upward</span></button>
+</div>
+
+<script src="shared.js"></script>
+</body>
+</html>

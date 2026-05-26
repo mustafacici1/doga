@@ -1,0 +1,876 @@
+<!DOCTYPE html>
+<html class="dark" lang="tr">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title id="page-title">Ürün Detayı - Doğa Kalorifer Kazan</title>
+<meta id="page-meta-desc" name="description" content="Doğa Kalorifer Kazan ürün detay sayfası. Endüstriyel kazan ve ısı transfer sistemleri özellikleri."/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="shared.css"/>
+<script id="tailwind-config">
+  tailwind.config={darkMode:"class",theme:{extend:{colors:{"tertiary":"#bcc7dd","on-background":"#dbe2f9","on-secondary":"#680017","secondary-fixed":"#ffdada","surface-dim":"#0b1323","on-primary-container":"#7583a3","error-container":"#93000a","on-secondary-fixed-variant":"#881c2b","secondary-fixed-dim":"#ffb3b4","secondary":"#ffb3b4","on-surface":"#dbe2f9","primary-fixed":"#d8e2ff","inverse-surface":"#dbe2f9","surface-bright":"#31394b","inverse-on-surface":"#293042","surface-container-highest":"#2d3546","surface-container":"#181f30","on-tertiary-fixed":"#111c2c","on-error-container":"#ffdad6","on-surface-variant":"#c5c6ce","inverse-primary":"#505e7d","on-secondary-fixed":"#40000b","on-tertiary-container":"#788498","error":"#ffb4ab","tertiary-fixed":"#d8e3fa","surface":"#0b1323","surface-container-low":"#141b2c","tertiary-fixed-dim":"#bcc7dd","outline-variant":"#44474d","on-error":"#690005","on-secondary-container":"#ff9da1","on-tertiary":"#263142","on-tertiary-fixed-variant":"#3c475a","background":"#0b1323","primary":"#b8c6ea","outline":"#8f9098","surface-tint":"#b8c6ea","surface-variant":"#2d3546","secondary-container":"#8b1e2d","on-primary-fixed-variant":"#384764","on-primary-fixed":"#0b1b36","on-primary":"#22304c","surface-container-lowest":"#060e1e","primary-container":"#0a1a35","primary-fixed-dim":"#b8c6ea","surface-container-high":"#222a3b","tertiary-container":"#101b2c"},borderRadius:{"DEFAULT":"0.125rem","lg":"0.25rem","xl":"0.5rem","full":"0.75rem"},spacing:{"margin-desktop":"64px","margin-mobile":"20px","gutter":"24px","unit":"8px","container-max":"1440px"},fontFamily:{"headline-lg-mobile":["Montserrat"],"display-lg":["Montserrat"],"body-lg":["Inter"],"label-sm":["Inter"],"headline-lg":["Montserrat"],"headline-md":["Montserrat"],"body-md":["Inter"]},fontSize:{"headline-lg-mobile":["32px",{"lineHeight":"40px","fontWeight":"700"}],"display-lg":["64px",{"lineHeight":"72px","letterSpacing":"-0.02em","fontWeight":"800"}],"body-lg":["18px",{"lineHeight":"28px","fontWeight":"400"}],"label-sm":["12px",{"lineHeight":"16px","letterSpacing":"0.05em","fontWeight":"600"}],"headline-lg":["40px",{"lineHeight":"48px","letterSpacing":"-0.01em","fontWeight":"700"}],"headline-md":["24px",{"lineHeight":"32px","fontWeight":"600"}],"body-md":["16px",{"lineHeight":"24px","fontWeight":"400"}]}}}}
+</script>
+</head>
+<body class="bg-background text-on-background antialiased min-h-screen flex flex-col selection:bg-secondary-container selection:text-on-surface overflow-x-hidden">
+
+<!-- Mobile Overlay -->
+<div id="mobile-overlay" class="fixed inset-0 bg-black/60 z-40 backdrop-blur-sm" onclick="closeMobileMenu()"></div>
+
+<!-- Mobile Menu -->
+<div id="mobile-menu" class="fixed top-0 right-0 h-full w-80 z-50 bg-surface-container-lowest border-l border-outline-variant/30 flex flex-col">
+  <div class="flex justify-between items-center p-6 border-b border-outline-variant/30">
+    <span class="font-headline-md text-headline-md font-bold text-on-surface">Menü</span>
+    <button onclick="closeMobileMenu()" class="text-on-surface-variant hover:text-on-surface transition-colors">
+      <span class="material-symbols-outlined">close</span>
+    </button>
+  </div>
+  <nav class="flex flex-col p-6 gap-2 flex-grow">
+    <a href="index.html" class="mobile-nav-link text-on-surface-variant font-medium font-label-sm text-label-sm uppercase py-3 px-4 rounded hover:bg-surface-container hover:text-primary transition-all" data-tr="Ana Sayfa" data-en="Home">Ana Sayfa</a>
+    <a href="products.html" class="mobile-nav-link text-primary font-bold font-label-sm text-label-sm uppercase py-3 px-4 rounded bg-secondary-container/20 border border-secondary-container/40" data-tr="Ürünler" data-en="Products">Ürünler</a>
+    <a href="production.html" class="mobile-nav-link text-on-surface-variant font-medium font-label-sm text-label-sm uppercase py-3 px-4 rounded hover:bg-surface-container hover:text-primary transition-all" data-tr="Üretim" data-en="Production">Üretim</a>
+    <a href="about.html" class="mobile-nav-link text-on-surface-variant font-medium font-label-sm text-label-sm uppercase py-3 px-4 rounded hover:bg-surface-container hover:text-primary transition-all" data-tr="Hakkımızda" data-en="About Us">Hakkımızda</a>
+    <a href="references.html" class="mobile-nav-link text-on-surface-variant font-medium font-label-sm text-label-sm uppercase py-3 px-4 rounded hover:bg-surface-container hover:text-primary transition-all" data-tr="Referanslar" data-en="References">Referanslar</a>
+    <a href="index.html#contact" class="mobile-nav-link text-on-surface-variant font-medium font-label-sm text-label-sm uppercase py-3 px-4 rounded hover:bg-surface-container hover:text-primary transition-all" data-tr="İletişim" data-en="Contact">İletişim</a>
+  </nav>
+  <div class="p-6 border-t border-outline-variant/30 flex flex-col gap-3">
+    <div class="flex gap-2">
+      <button onclick="setLang('tr')" id="mobile-lang-tr" class="lang-btn flex-1 justify-center active"><span class="flag">🇹🇷</span><span class="font-label-sm text-label-sm text-on-surface">TR</span></button>
+      <button onclick="setLang('en')" id="mobile-lang-en" class="lang-btn flex-1 justify-center"><span class="flag">🇬🇧</span><span class="font-label-sm text-label-sm text-on-surface">EN</span></button>
+    </div>
+    <button class="btn-primary text-white font-label-sm text-label-sm uppercase px-6 py-3 rounded w-full i18n" data-tr="Teklif Al" data-en="Get Quote">Teklif Al</button>
+  </div>
+</div>
+
+<!-- Navbar -->
+<nav class="fixed top-0 w-full z-30 bg-surface/80 backdrop-blur-xl border-b border-outline-variant/30" id="navbar">
+  <div class="flex justify-between items-center px-5 md:px-16 py-4 max-w-[1440px] mx-auto">
+    <a href="index.html" class="flex items-center gap-2 group">
+      <div class="w-9 h-9 bg-secondary-container rounded flex items-center justify-center group-hover:shadow-[0_0_15px_rgba(139,30,45,0.5)] transition-all">
+        <span class="material-symbols-outlined text-secondary icon-filled text-[20px]">local_fire_department</span>
+      </div>
+      <span class="font-headline-md text-headline-md font-bold tracking-tighter text-on-surface">Doğa <span class="text-secondary">Kalorifer</span></span>
+    </a>
+    <ul class="hidden md:flex gap-8 items-center">
+      <li><a href="index.html" class="nav-link text-on-surface-variant font-medium font-label-sm text-label-sm uppercase hover:text-primary transition-colors i18n" data-tr="Ana Sayfa" data-en="Home">Ana Sayfa</a></li>
+      <li><a href="products.html" class="nav-link active text-primary font-bold font-label-sm text-label-sm uppercase i18n" data-tr="Ürünler" data-en="Products">Ürünler</a></li>
+      <li><a href="production.html" class="nav-link text-on-surface-variant font-medium font-label-sm text-label-sm uppercase hover:text-primary transition-colors i18n" data-tr="Üretim" data-en="Production">Üretim</a></li>
+      <li><a href="about.html" class="nav-link text-on-surface-variant font-medium font-label-sm text-label-sm uppercase hover:text-primary transition-colors i18n" data-tr="Hakkımızda" data-en="About">Hakkımızda</a></li>
+      <li><a href="references.html" class="nav-link text-on-surface-variant font-medium font-label-sm text-label-sm uppercase hover:text-primary transition-colors i18n" data-tr="Referanslar" data-en="References">Referanslar</a></li>
+      <li><a href="index.html#contact" class="nav-link text-on-surface-variant font-medium font-label-sm text-label-sm uppercase hover:text-primary transition-colors i18n" data-tr="İletişim" data-en="Contact">İletişim</a></li>
+    </ul>
+    <div class="hidden md:flex items-center gap-3">
+      <div class="flex items-center gap-1 bg-surface-container/60 rounded-lg p-1 border border-outline-variant/30">
+        <button onclick="setLang('tr')" id="lang-tr" class="lang-btn active"><span class="flag">🇹🇷</span><span class="font-label-sm text-label-sm text-on-surface text-[11px]">TR</span></button>
+        <button onclick="setLang('en')" id="lang-en" class="lang-btn"><span class="flag">🇬🇧</span><span class="font-label-sm text-label-sm text-on-surface text-[11px]">EN</span></button>
+      </div>
+      <button class="btn-primary text-white font-label-sm text-label-sm uppercase px-6 py-2.5 rounded i18n" data-tr="Teklif Al" data-en="Get Quote">Teklif Al</button>
+    </div>
+    <button class="md:hidden text-on-surface p-2 hover:text-secondary transition-colors" onclick="openMobileMenu()"><span class="material-symbols-outlined">menu</span></button>
+  </div>
+</nav>
+
+<main class="flex-grow flex flex-col pt-[72px]">
+
+  <!-- Breadcrumbs & Quick Nav -->
+  <section class="pt-8 px-5 md:px-16 max-w-[1440px] mx-auto w-full">
+    <div class="flex items-center gap-2 text-on-surface-variant font-label-sm text-label-sm reveal">
+      <a href="index.html" class="hover:text-primary transition-colors i18n" data-tr="Ana Sayfa" data-en="Home">Ana Sayfa</a>
+      <span class="material-symbols-outlined text-[16px]">chevron_right</span>
+      <a href="products.html" class="hover:text-primary transition-colors i18n" data-tr="Ürünler" data-en="Products">Ürünler</a>
+      <span class="material-symbols-outlined text-[16px]">chevron_right</span>
+      <span class="text-primary font-semibold" id="breadcrumb-product-name">Ürün Detayı</span>
+    </div>
+  </section>
+
+  <!-- Product Detail Hero -->
+  <section class="py-12 px-5 md:px-16 max-w-[1440px] mx-auto w-full">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+      
+      <!-- Left: Description and Details (lg:span-7) -->
+      <div class="lg:col-span-7 space-y-8 reveal">
+        <div>
+          <div class="flex items-center gap-3 mb-4 flex-wrap">
+            <span class="glass-panel text-secondary font-label-sm text-label-sm uppercase tracking-widest px-3 py-1 rounded-full border border-secondary-container/40" id="detail-category-badge">Katı Yakıt</span>
+            <div class="glass-panel px-3 py-1 rounded-full flex items-center gap-1.5 border border-outline-variant/30">
+              <span class="w-1.5 h-1.5 bg-primary rounded-full animate-pulse-glow"></span>
+              <span class="font-label-sm text-label-sm text-on-surface i18n" data-tr="Endüstriyel Sınıf" data-en="Industrial Grade">Endüstriyel Sınıf</span>
+            </div>
+          </div>
+          <h1 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-surface font-black mb-3" id="detail-title">DKK-Solid Serisi 500</h1>
+          <p class="font-body-lg text-body-lg text-primary/80 font-medium mb-6" id="detail-subtitle">Otomatik Kül Tahliyeli Katı Yakıt Kazanı</p>
+          <p class="font-body-md text-body-md text-on-surface-variant leading-relaxed" id="detail-description">
+            Yükleniyor...
+          </p>
+        </div>
+
+        <!-- Dynamic Specs Badges (Hero Grid Chips) -->
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-4" id="detail-chips-grid">
+          <!-- Dynamically populated chips -->
+        </div>
+
+        <!-- Detailed Specifications Table -->
+        <div class="glass-card rounded-xl p-4 sm:p-6 border border-outline-variant/30 glow-blue">
+          <h3 class="font-headline-md text-[18px] text-on-surface font-bold mb-6 flex items-center gap-2">
+            <span class="material-symbols-outlined text-primary text-[22px] icon-filled">tune</span>
+            <span class="i18n" data-tr="Teknik Özellikler" data-en="Technical Specifications">Teknik Özellikler</span>
+          </h3>
+          <div class="overflow-hidden border border-outline-variant/20 rounded-lg">
+            <table class="w-full text-left font-body-md text-body-md">
+              <tbody id="specs-table-body" class="divide-y divide-outline-variant/10">
+                <!-- Dynamically populated table rows -->
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Premium Key Features List -->
+        <div class="space-y-4">
+          <h3 class="font-headline-md text-[18px] text-on-surface font-bold flex items-center gap-2">
+            <span class="material-symbols-outlined text-secondary text-[22px] icon-filled">verified</span>
+            <span class="i18n" data-tr="Öne Çıkan Özellikler" data-en="Key Features">Öne Çıkan Özellikler</span>
+          </h3>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4" id="features-list-container">
+            <!-- Dynamically populated list -->
+          </div>
+        </div>
+
+        <!-- Action Button -->
+        <div class="pt-4 flex flex-col sm:flex-row gap-4">
+          <button onclick="scrollToContact()" class="btn-primary text-white font-label-sm text-label-sm uppercase px-8 py-4 rounded flex items-center justify-center gap-2 group">
+            <span class="i18n" data-tr="Hemen Teklif İste" data-en="Request Quote Now">Hemen Teklif İste</span>
+            <span class="material-symbols-outlined group-hover:translate-y-0.5 transition-transform text-[20px]">arrow_downward</span>
+          </button>
+          <a href="products.html" class="btn-ghost text-on-surface font-label-sm text-label-sm uppercase px-8 py-4 rounded flex items-center justify-center gap-2 glass-panel">
+            <span class="i18n" data-tr="Tüm Ürünler" data-en="All Products">Tüm Ürünler</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Right: Interactive Media Gallery (lg:span-5) -->
+      <div class="lg:col-span-5 space-y-6 lg:sticky lg:top-24 reveal delay-200">
+        <!-- Main Media Container -->
+        <div class="glass-card rounded-xl overflow-hidden relative border border-outline-variant/30 group">
+          <!-- Main Image -->
+          <div id="main-image-container" class="aspect-[4/3] bg-surface-container relative overflow-hidden flex items-center justify-center">
+            <img id="main-product-image" src="" alt="" class="w-full h-full object-cover transition-transform duration-700 hover:scale-105"/>
+            <div class="absolute inset-0 bg-gradient-to-t from-[#060e1e]/60 to-transparent pointer-events-none"></div>
+          </div>
+          
+          <!-- Main Video (Hidden initially) -->
+          <div id="main-video-container" class="aspect-[4/3] bg-black hidden relative">
+            <video id="detail-video" class="w-full h-full object-cover" controls preload="metadata">
+              <source id="video-source" src="" type="video/mp4"/>
+            </video>
+            <button onclick="closeVideo()" class="absolute top-4 right-4 bg-black/60 hover:bg-black/90 text-white w-9 h-9 rounded-full flex items-center justify-center border border-white/20 transition-colors z-10">
+              <span class="material-symbols-outlined">close</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Dynamic Thumbnails and Video Button -->
+        <div class="flex flex-wrap gap-3" id="media-tabs">
+          <!-- Thumbnail Tab -->
+          <button id="tab-thumb-1" onclick="switchMedia('image')" class="w-20 h-16 rounded-lg overflow-hidden border-2 border-secondary bg-surface-container transition-all flex-shrink-0 relative group">
+            <img id="thumb-image-1" src="" alt="Thumbnail 1" class="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity"/>
+            <div class="absolute inset-0 bg-black/10 group-hover:bg-transparent"></div>
+          </button>
+          
+          <!-- Dynamic placeholders or sub-images if available -->
+          <button id="tab-thumb-2" onclick="switchMedia('image-sub')" class="w-20 h-16 rounded-lg overflow-hidden border border-outline-variant/50 hover:border-primary/50 bg-surface-container transition-all flex-shrink-0 relative group hidden">
+            <img id="thumb-image-2" src="" alt="Thumbnail 2" class="w-full h-full object-cover opacity-60 group-hover:opacity-100 transition-opacity"/>
+            <div class="absolute inset-0 bg-black/20 group-hover:bg-transparent"></div>
+          </button>
+
+          <!-- Video Button -->
+          <button id="tab-video" onclick="switchMedia('video')" class="h-16 px-4 rounded-lg border border-outline-variant/50 hover:border-secondary/50 bg-[#8b1e2d]/10 hover:bg-[#8b1e2d]/20 transition-all flex items-center gap-2 text-secondary font-label-sm text-label-sm font-semibold flex-shrink-0">
+            <div class="w-8 h-8 rounded-full bg-secondary-container/40 flex items-center justify-center">
+              <span class="material-symbols-outlined text-[18px] icon-filled text-secondary animate-pulse">play_arrow</span>
+            </div>
+            <span class="i18n" data-tr="Videoyu İzle" data-en="Watch Video">Videoyu İzle</span>
+          </button>
+        </div>
+
+        <!-- Certification Badge Box -->
+        <div class="glass-panel rounded-xl p-4 flex items-center gap-4 border border-outline-variant/20">
+          <span class="material-symbols-outlined text-[40px] text-primary icon-filled shrink-0">workspace_premium</span>
+          <div>
+            <div class="font-label-sm text-label-sm text-on-surface font-bold uppercase tracking-wider mb-0.5 i18n" data-tr="Uluslararası Kalite Standartları" data-en="International Quality Standards">Uluslararası Kalite Standartları</div>
+            <p class="font-label-sm text-[11px] text-on-surface-variant i18n" data-tr="Bu ürün Avrupa PED (Basınçlı Ekipmanlar Direktifi) standartlarına göre üretilmiş olup, CE belgesine sahiptir." data-en="This product is manufactured in compliance with European PED standards and is CE certified.">Bu ürün Avrupa PED standartlarına göre üretilmiş olup, CE belgesine sahiptir.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <div class="section-divider mx-16"></div>
+
+  <!-- Similar Products Section -->
+  <section class="py-20 px-5 md:px-16 max-w-[1440px] mx-auto w-full">
+    <div class="mb-12 reveal">
+      <div class="flex items-center gap-4 mb-4">
+        <div class="w-12 h-0.5 bg-secondary"></div>
+        <span class="font-label-sm text-label-sm text-secondary uppercase tracking-widest i18n" data-tr="Sizin İçin Seçtiklerimiz" data-en="Selected For You">Sizin İçin Seçtiklerimiz</span>
+      </div>
+      <h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-surface i18n" data-tr="Benzer Ürünler" data-en="Similar Products">Benzer Ürünler</h2>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6" id="similar-grid">
+      <!-- Dynamically filled with 3 other products -->
+    </div>
+  </section>
+
+  <!-- Dynamic Quote Form Section -->
+  <section id="quote-form-section" class="py-24 px-5 md:px-16 bg-surface-container-low border-t border-outline-variant/20">
+    <div class="max-w-[1440px] mx-auto">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        
+        <!-- Left: Call to Action Details -->
+        <div class="lg:col-span-5 space-y-6 reveal">
+          <div class="flex items-center gap-4">
+            <div class="w-12 h-0.5 bg-secondary"></div>
+            <span class="font-label-sm text-label-sm text-secondary uppercase tracking-widest i18n" data-tr="Teklif İsteme" data-en="Quote Request">Teklif İsteme</span>
+          </div>
+          <h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-surface leading-tight">
+            <span class="i18n" data-tr="Bu Ürün İçin" data-en="Get a Customized">Bu Ürün İçin</span><br/>
+            <span class="text-gradient-fire i18n" data-tr="Özel Teklif Alın" data-en="Quote for this Product">Özel Teklif Alın</span>
+          </h2>
+          <p class="font-body-lg text-body-lg text-on-surface-variant i18n"
+            data-tr="Projelerinizin ısıl ihtiyaçlarını analiz edip, bütçenize ve prosesinize en uygun konfigürasyonu ve fiyat teklifini hazırlayalım."
+            data-en="Let us analyze the thermal requirements of your projects and prepare the most suitable configuration and price quote for your budget and process.">
+            Projelerinizin ısıl ihtiyaçlarını analiz edip, bütçenize ve prosesinize en uygun konfigürasyonu ve fiyat teklifini hazırlayalım.
+          </p>
+          <div class="space-y-4 pt-4">
+            <div class="flex items-center gap-3">
+              <span class="material-symbols-outlined text-secondary icon-filled text-[20px]">verified</span>
+              <span class="font-body-md text-body-md text-on-surface i18n" data-tr="24 saat içinde geri dönüş garantisi" data-en="Guaranteed response within 24 hours">24 saat içinde geri dönüş garantisi</span>
+            </div>
+            <div class="flex items-center gap-3">
+              <span class="material-symbols-outlined text-secondary icon-filled text-[20px]">engineering</span>
+              <span class="font-body-md text-body-md text-on-surface i18n" data-tr="Ücretsiz mühendislik ön analizi" data-en="Free engineering pre-analysis">Ücretsiz mühendislik ön analizi</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Pre-filled Contact Form -->
+        <div class="lg:col-span-7 glass-card rounded-xl p-5 sm:p-8 border border-outline-variant/30 glow-red reveal delay-200">
+          <form onsubmit="return handleFormSubmit(event);" class="space-y-5">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-widest mb-2 block i18n" data-tr="Ad Soyad" data-en="Full Name">Ad Soyad</label>
+                <input required type="text" class="w-full bg-[#070F1F] border border-outline-variant/50 rounded text-on-surface py-3 px-4 focus:outline-none input-glow-focus transition-all placeholder:text-on-surface-variant/40 font-body-md text-body-md" 
+                  placeholder="Ali Yılmaz" id="contact-name"/>
+              </div>
+              <div>
+                <label class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-widest mb-2 block i18n" data-tr="E-posta" data-en="Email">E-posta</label>
+                <input required type="email" class="w-full bg-[#070F1F] border border-outline-variant/50 rounded text-on-surface py-3 px-4 focus:outline-none input-glow-focus transition-all placeholder:text-on-surface-variant/40 font-body-md text-body-md" 
+                  placeholder="ali@sirket.com" id="contact-email"/>
+              </div>
+            </div>
+            <div>
+              <label class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-widest mb-2 block i18n" data-tr="İlgilenilen Ürün" data-en="Product of Interest">İlgilenilen Ürün</label>
+              <input required readonly type="text" class="w-full bg-surface-container/50 border border-outline-variant/30 rounded text-primary font-semibold py-3 px-4 focus:outline-none placeholder:text-on-surface-variant/40 font-body-md text-body-md cursor-not-allowed" 
+                id="contact-subject"/>
+            </div>
+            <div>
+              <label class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-widest mb-2 block i18n" data-tr="Proje Detayları / Notlar" data-en="Project Details / Notes">Proje Detayları / Notlar</label>
+              <textarea required rows="4" class="w-full bg-[#070F1F] border border-outline-variant/50 rounded text-on-surface py-3 px-4 focus:outline-none input-glow-focus transition-all placeholder:text-on-surface-variant/40 font-body-md text-body-md resize-none" 
+                placeholder="Lütfen kapasite, çalışma basıncı ve montaj yeri gibi bilgileri belirtin..." id="contact-message" data-placeholder-tr="Lütfen kapasite, çalışma basıncı ve montaj yeri gibi bilgileri belirtin..." data-placeholder-en="Please state requirements like capacity, working pressure, and installation site..."></textarea>
+            </div>
+            <button type="submit" class="btn-primary text-white font-label-sm text-label-sm uppercase px-8 py-4 rounded w-full flex items-center justify-center gap-2 group">
+              <span class="i18n" data-tr="Teklif Talebi Gönder" data-en="Submit Quote Request">Teklif Talebi Gönder</span>
+              <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform text-[20px]">send</span>
+            </button>
+            <div id="form-success-msg" class="hidden text-green-400 font-semibold text-center font-body-md py-2 border border-green-500/20 bg-green-500/5 rounded">
+              <span class="i18n" data-tr="Teklif talebiniz başarıyla gönderilmiştir. En kısa sürede sizinle iletişime geçeceğiz." data-en="Your quote request has been successfully submitted. We will contact you shortly.">Teklif talebiniz başarıyla gönderilmiştir. En kısa sürede sizinle iletişime geçeceğiz.</span>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- Footer -->
+<footer class="w-full pt-16 pb-8 bg-surface-container-lowest border-t border-secondary-container/20">
+  <div class="max-w-[1440px] mx-auto px-5 md:px-16">
+    <div class="grid grid-cols-1 md:grid-cols-4 gap-10 mb-12">
+      <div class="md:col-span-2">
+        <div class="flex items-center gap-2 mb-4">
+          <div class="w-9 h-9 bg-secondary-container rounded flex items-center justify-center"><span class="material-symbols-outlined text-secondary icon-filled text-[20px]">local_fire_department</span></div>
+          <span class="font-headline-md text-headline-md font-black text-on-surface">Doğa Kalorifer Kazan</span>
+        </div>
+        <p class="font-body-md text-body-md text-on-surface-variant max-w-xs i18n" data-tr="Mühendislik Gücü." data-en="Engineering Force.">Mühendislik Gücü.</p>
+      </div>
+      <div>
+        <h4 class="font-label-sm text-label-sm text-on-surface uppercase tracking-widest mb-4 i18n" data-tr="Sayfalar" data-en="Pages">Sayfalar</h4>
+        <div class="flex flex-col gap-3">
+          <a href="index.html" class="font-body-md text-body-md text-on-surface-variant hover:text-secondary transition-colors i18n" data-tr="Ana Sayfa" data-en="Home">Ana Sayfa</a>
+          <a href="products.html" class="font-body-md text-body-md text-on-surface-variant hover:text-secondary transition-colors i18n" data-tr="Ürünler" data-en="Products">Ürünler</a>
+          <a href="production.html" class="font-body-md text-body-md text-on-surface-variant hover:text-secondary transition-colors i18n" data-tr="Üretim" data-en="Production">Üretim</a>
+          <a href="about.html" class="font-body-md text-body-md text-on-surface-variant hover:text-secondary transition-colors i18n" data-tr="Hakkımızda" data-en="About">Hakkımızda</a>
+        </div>
+      </div>
+      <div>
+        <h4 class="font-label-sm text-label-sm text-on-surface uppercase tracking-widest mb-4 i18n" data-tr="Yasal" data-en="Legal">Yasal</h4>
+        <div class="flex flex-col gap-3">
+          <a href="#" class="font-body-md text-body-md text-on-surface-variant hover:text-secondary transition-colors i18n" data-tr="Gizlilik Politikası" data-en="Privacy Policy">Gizlilik Politikası</a>
+          <a href="#" class="font-body-md text-body-md text-on-surface-variant hover:text-secondary transition-colors i18n" data-tr="ISO Sertifikaları" data-en="ISO Certificates">ISO Sertifikaları</a>
+        </div>
+      </div>
+    </div>
+    <div class="border-t border-outline-variant/20 pt-8">
+      <p class="font-label-sm text-label-sm text-on-surface-variant/60 i18n" data-tr="© 2024 Doğa Kalorifer Kazan. Tüm hakları saklıdır." data-en="© 2024 Doğa Kalorifer Kazan. All rights reserved.">© 2024 Doğa Kalorifer Kazan. Tüm hakları saklıdır.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- FABs -->
+<div class="fixed bottom-8 right-6 z-50 flex flex-col gap-3 items-end">
+  <a href="https://wa.me/905550000000" target="_blank" class="bg-surface-container-high text-on-surface rounded-full p-4 border border-outline-variant/50 hover:bg-secondary-container hover:scale-110 transition-all duration-300 flex items-center justify-center shadow-lg"><span class="material-symbols-outlined icon-filled">chat</span></a>
+  <a href="tel:+905550000000" class="bg-surface-container-high text-on-surface rounded-full p-4 border border-outline-variant/50 hover:bg-secondary-container hover:scale-110 transition-all duration-300 flex items-center justify-center shadow-lg"><span class="material-symbols-outlined icon-filled">call</span></a>
+  <button onclick="window.scrollTo({top:0,behavior:'smooth'})" class="bg-secondary-container text-on-surface rounded-full p-4 hover:scale-110 transition-all duration-300 flex items-center justify-center shadow-lg"><span class="material-symbols-outlined icon-filled">arrow_upward</span></button>
+</div>
+
+<script src="shared.js"></script>
+<script>
+  // Product Database
+  const products = {
+    "dkk-solid-500": {
+      id: "dkk-solid-500",
+      category: "solid",
+      categoryTr: "Katı Yakıt",
+      categoryEn: "Solid Fuel",
+      titleTr: "DKK-Solid Serisi 500",
+      titleEn: "DKK-Solid Series 500",
+      subtitleTr: "Otomatik Kül Tahliyeli Katı Yakıt Kazanı",
+      subtitleEn: "Solid Fuel Boiler with Automatic Ash Removal",
+      descTr: "DKK-Solid Serisi 500, endüstriyel tesisler, oteller ve büyük konutlar için tasarlanmış yüksek verimli, tam otomatik katı yakıtlı kalorifer kazanıdır. Gelişmiş stoker yapısı sayesinde kömür, pellet ve diğer katı yakıtları tam yanma ve minimum emisyon ile yakar. Otomatik kül boşaltma ve boru temizleme sistemleri sayesinde bakım ihtiyacı son derece düşüktür.",
+      descEn: "The DKK-Solid Series 500 is a high-efficiency, fully automatic solid fuel boiler designed for industrial plants, hotels, and large residential complexes. Thanks to its advanced stoker structure, it burns coal, pellets, and other solid fuels with complete combustion and minimum emissions. Maintenance requirements are extremely low due to automated ash removal and tube cleaning systems.",
+      image: "https://lh3.googleusercontent.com/aida-public/AB6AXuCrv-nzBqkCWhKNW4Q1IRFvZaDNOOXNVAxQwCxe5JTSlp-I7oHZWWbX9AIpuaypKzy6hh1sl0txxZhz7EIaxl42fu-HDLcJtfcS0ucB3ziqfyAtppbZnWyP_bbR6_9PrYWNzar_4Gpqco5-hW_l6-WZroHbKx-7I6v8GReQ5FaeBnbIVqcgh-p_6nkzZaoH4xTPnm9GLzSf5oY3EczLJ8Bacrsbqi46HxcmpuE3U37PZehZOx1F4PBnXa6D6PHE0_O1Pnlpi62vbhTH",
+      imageSub: "https://lh3.googleusercontent.com/aida-public/AB6AXuCdYYIx90DGptMoyzRPscUg4LZ1vL6YNYoVwI_CCPzBCTyqP61T-aArazC-aXhoKUTb9mb8UyL9yeFZtdEmWX8sd-LBW9PT4Qc7kIF2i_tMUhr_TxblM3at6n5lpvttGTq8YnfzMvijBkmsXFrcTW6lgEVTxPTaEVdW3JXlw33UvMiAU3pL9aPyADQzL27KOjPgYjNQroSZB0lgMPou-oCoHwiK9fUsoZmvJeD5dwe_DkpWntbZaBlJg0E9ff-06DCvLCZah8Bcvwrb",
+      video: "https://cdn.pixabay.com/video/2019/11/14/29036-373151834_large.mp4",
+      chips: [
+        { labelTr: "Kapasite", labelEn: "Capacity", value: "500k kcal/h" },
+        { labelTr: "Verim", labelEn: "Efficiency", value: "> 88%" },
+        { labelTr: "Basınç", labelEn: "Pressure", value: "10 Bar" },
+        { labelTr: "Yakıt", labelEn: "Fuel", value: "Kömür / Pellet" }
+      ],
+      specs: [
+        { labelTr: "Nominal Isı Gücü", labelEn: "Nominal Heat Output", value: "580 kW / 500.000 kcal/h" },
+        { labelTr: "Maksimum Basınç", labelEn: "Max Working Pressure", value: "10 Bar (Opsiyonel 16 Bar)" },
+        { labelTr: "Kazan Verimi", labelEn: "Boiler Efficiency", value: "%88.5" },
+        { labelTr: "Yakıt Cinsi", labelEn: "Fuel Type", value: "Stokerli Kömür, Biyokütle, Prina, Pellet" },
+        { labelTr: "Su Hacmi", labelEn: "Water Volume", value: "2.400 Litre" },
+        { labelTr: "Güç Beslemesi", labelEn: "Power Supply", value: "380 V / 50 Hz" },
+        { labelTr: "Baca Çapı", labelEn: "Flue Diameter", value: "Ø 350 mm" }
+      ],
+      featuresTr: [
+        "Otomatik yakıt yükleme ve dijital PLC ekran kontrolü",
+        "Modülasyonlu yanma havası fanı ile yakıt tasarrufu",
+        "Otomatik kül tahliye ve boru kurum temizleme sistemi",
+        "Geri yanma emniyet sistemi ve emniyet ventilleri",
+        "Çevre dostu düşük partikül emisyon değerli tasarım"
+      ],
+      featuresEn: [
+        "Automatic fuel loading and digital PLC screen control",
+        "Fuel saving with modulated combustion air fan",
+        "Automated ash extraction and tube cleaning system",
+        "Back-burn safety mechanism and safety relief valves",
+        "Environmentally friendly design with low particulate emissions"
+      ]
+    },
+    "dkk-aqua-max-1200": {
+      id: "dkk-aqua-max-1200",
+      category: "water",
+      categoryTr: "Sıcak Su",
+      categoryEn: "Hot Water",
+      titleTr: "DKK-Aqua Max 1200",
+      titleEn: "DKK-Aqua Max 1200",
+      subtitleTr: "Yüksek Kapasiteli Sıcak Su Üretim Sistemi",
+      subtitleEn: "High-Capacity Hot Water Generation System",
+      descTr: "DKK-Aqua Max 1200, büyük endüstriyel tesislerin sıcak su ve proses ısıtma gereksinimlerini karşılamak üzere tasarlanmış, üst segment üç geçişli silindirik sıcak su kazanıdır. Yüksek çalışma basınçlarına (16 Bar) dayanıklı yapısı, termal şokları absorbe edebilen tasarımı ve modern otomasyon altyapısıyla kesintisiz sıcak su sağlar.",
+      descEn: "DKK-Aqua Max 1200 is a premium three-pass cylindrical hot water boiler designed to meet the hot water and process heating requirements of large industrial plants. With its structure resistant to high working pressures (16 Bar), its design capable of absorbing thermal shocks, and its modern automation infrastructure, it provides uninterrupted hot water.",
+      image: "https://lh3.googleusercontent.com/aida-public/AB6AXuBSFXFaeRybf1Vi8CYbC2yEKXXckg9uz1IRQ2aPOqlwgDZdHnEDp9yKjuKzdHPABS2w252o8Cb44cV91Q42C2enJwHwuBHmWU70f1Cih5CibQ2oRga35X3wYwTu_BMUjoyU9tcIpWW3JYeBDBh-ge8u-igpiffc6VLhDjczGwAMB7GfJEO3S590oxrRkdUythe833_wV3ZdJ0AdBqNyIA9x_gafGO6p4yY36H7Imh2TkCFa4DraU1Nx4YUpsI_qJ4umD_0ZPyzJjDa2",
+      imageSub: "https://lh3.googleusercontent.com/aida-public/AB6AXuDd75ws6OuodYzZvp71P2lZbsTuxVF_BdKGCfugSDhzSOa8P5SK1K20m-x_D0yv4fGmMCp19N7hFyIDEKK9D0JpM_Kv7q7GDNRtdyiJ7cxyYt2XGi8XmdX_3bVv1UAo7Kx_Trrl7FrYdtTwKwJBPhlwbTPCfoWU2G7jRdEwghrwVBvsL9CXZPacvqKawly6PoO1lUGjO9A3cb2bTSu_lSxHvLUGwRGrCD0Nc0Ncd9ytJMOUxaEW6vRr50-KD59Dv6xcW7vF4Bcg6oqs",
+      video: "https://assets.mixkit.co/videos/preview/mixkit-flames-in-a-bonfire-in-the-night-8-large.mp4",
+      chips: [
+        { labelTr: "Kapasite", labelEn: "Capacity", value: "1.200 kW" },
+        { labelTr: "Sıcaklık", labelEn: "Max Temp", value: "110°C" },
+        { labelTr: "Verim", labelEn: "Efficiency", value: "> 91%" },
+        { labelTr: "Basınç", labelEn: "Pressure", value: "16 Bar" }
+      ],
+      specs: [
+        { labelTr: "Nominal Isı Gücü", labelEn: "Nominal Heat Output", value: "1.200 kW / 1.030.000 kcal/h" },
+        { labelTr: "Maksimum Basınç", labelEn: "Max Working Pressure", value: "16 Bar" },
+        { labelTr: "Kazan Verimi", labelEn: "Boiler Efficiency", value: "%91.8" },
+        { labelTr: "Maks. Çalışma Sıcaklığı", labelEn: "Max Operating Temp", value: "110 °C" },
+        { labelTr: "Yakıt Cinsi", labelEn: "Fuel Type", value: "Doğalgaz, LPG, Motorin, Ağır Sıvı Yakıt" },
+        { labelTr: "Kazan Su Hacmi", labelEn: "Boiler Water Volume", value: "3.200 Litre" },
+        { labelTr: "Baca Çapı", labelEn: "Flue Diameter", value: "Ø 400 mm" }
+      ],
+      featuresTr: [
+        "Tam silindirik üç geçişli alev geri dönüşlü yüksek mukavemet gövdesi",
+        "Ultra düşük baca gazı sıcaklığı ve entegre ekonomizer uyumu",
+        "Sıcak su ağlarında termal şokları önleyen özel iç tasarım",
+        "PLC ve Scada entegrasyonlu oransal kontrol paneli",
+        "Düşük NOx ve CO emisyonlu çevreci yanma hücresi"
+      ],
+      featuresEn: [
+        "Fully cylindrical three-pass wet-back high-strength body design",
+        "Ultra-low exhaust flue temperature & economizer compatibility",
+        "Special internal design preventing thermal shocks in hot water networks",
+        "Proportional control panel with PLC and Scada integration",
+        "Eco-friendly combustion chamber with low NOx and CO emissions"
+      ]
+    },
+    "ozel-muhendislik": {
+      id: "ozel-muhendislik",
+      category: "custom",
+      categoryTr: "Özel",
+      categoryEn: "Custom",
+      titleTr: "Özel Mühendislik Çözümleri",
+      titleEn: "Custom Engineering Solutions",
+      subtitleTr: "Prosese Özel Endüstriyel Kazan ve Isı Sistemleri",
+      subtitleEn: "Process-Specific Industrial Boilers & Heat Systems",
+      descTr: "Standart ürünlerin yetersiz kaldığı özel proses gereksinimleriniz için Doğa Kalorifer Ar-Ge ekibi tarafından geliştirilen anahtar teslim termal çözümler. Kimya, tekstil, gıda, petrokimya ve enerji sektörleri için EN 12952/12953, ASME standartlarına tam uyumlu, özel akışkanlı ve yüksek basınçlı sistemlerin mühendislik, imalat ve montajını yapıyoruz.",
+      descEn: "Turnkey thermal solutions developed by the Doğa Kalorifer R&D team for specialized process requirements where standard products are insufficient. We engineer, manufacture, and install customized fluid and high-pressure systems fully compliant with EN 12952/12953 and ASME standards for the chemical, textile, food, petrochemical, and energy sectors.",
+      image: "https://lh3.googleusercontent.com/aida-public/AB6AXuCrv-nzBqkCWhKNW4Q1IRFvZaDNOOXNVAxQwCxe5JTSlp-I7oHZWWbX9AIpuaypKzy6hh1sl0txxZhz7EIaxl42fu-HDLcJtfcS0ucB3ziqfyAtppbZnWyP_bbR6_9PrYWNzar_4Gpqco5-hW_l6-WZroHbKx-7I6v8GReQ5FaeBnbIVqcgh-p_6nkzZaoH4xTPnm9GLzSf5oY3EczLJ8Bacrsbqi46HxcmpuE3U37PZehZOx1F4PBnXa6D6PHE0_O1Pnlpi62vbhTH",
+      imageSub: "https://lh3.googleusercontent.com/aida-public/AB6AXuBSFXFaeRybf1Vi8CYbC2yEKXXckg9uz1IRQ2aPOqlwgDZdHnEDp9yKjuKzdHPABS2w252o8Cb44cV91Q42C2enJwHwuBHmWU70f1Cih5CibQ2oRga35X3wYwTu_BMUjoyU9tcIpWW3JYeBDBh-ge8u-igpiffc6VLhDjczGwAMB7GfJEO3S590oxrRkdUythe833_wV3ZdJ0AdBqNyIA9x_gafGO6p4yY36H7Imh2TkCFa4DraU1Nx4YUpsI_qJ4umD_0ZPyzJjDa2",
+      video: "https://assets.mixkit.co/videos/preview/mixkit-welding-sparks-close-up-42031-large.mp4",
+      chips: [
+        { labelTr: "Kapasite", labelEn: "Capacity", value: "Özelleştirilmiş" },
+        { labelTr: "Standart", labelEn: "Standard", value: "EN / ASME" },
+        { labelTr: "Sertifika", labelEn: "Cert.", value: "CE / Lloyd" },
+        { labelTr: "Süre", labelEn: "Timeline", value: "Projeye Göre" }
+      ],
+      specs: [
+        { labelTr: "Maksimum Kapasite", labelEn: "Max Capacity", value: "Prosese Göre Sınırsız / Modüler" },
+        { labelTr: "Tasarım Normları", labelEn: "Design Norms", value: "EN 12953, EN 12952, ASME Section I/VIII" },
+        { labelTr: "Sertifikasyon", labelEn: "Certification", value: "CE, PED 2014/68/EU, Bureau Veritas, TÜV" },
+        { labelTr: "Akışkan Tipleri", labelEn: "Fluid Types", value: "Kızgın Yağ, Kızgın Su, Yüksek Basınçlı Buhar" },
+        { labelTr: "Yanma Teknolojisi", labelEn: "Combustion Tech", value: "Akışkan Yataklı, Izgaralı, Toz Yakıtlı, Brülörlü" },
+        { labelTr: "Kontrol Sistemleri", labelEn: "Control Systems", value: "DCS, PLC (Siemens S7-1500 / Allen Bradley)" }
+      ],
+      featuresTr: [
+        "Prosese özel 3D CAD modelleme, CFD akış ve FEA stres testleri",
+        "Enerji geri kazanımı için atık baca gazı reküperatör ve ekonomizerleri",
+        "Ağır sanayi şartlarına uygun alaşımlı çelik ve zırhlı izolasyon kaplama",
+        "Fabrika otomasyon altyapılarına (DCS/SCADA) haberleşme protokol entegrasyonu",
+        "Süpervizörlük, anahtar teslim montaj ve yerinde devreye alma hizmetleri"
+      ],
+      featuresEn: [
+        "Process-specific 3D CAD modeling, CFD flow & FEA stress analysis",
+        "Waste gas recuperators and economizers for energy recovery",
+        "Alloy steel manufacturing and armored insulation for heavy industrial duties",
+        "Communication protocol integration with plant automation systems (DCS/SCADA)",
+        "Supervision, turnkey mechanical assembly, and commissioning services"
+      ]
+    },
+    "dkk-stoker-pro-800": {
+      id: "dkk-stoker-pro-800",
+      category: "solid",
+      categoryTr: "Katı Yakıt",
+      categoryEn: "Solid Fuel",
+      titleTr: "DKK-Stoker Pro 800",
+      titleEn: "DKK-Stoker Pro 800",
+      subtitleTr: "Yüksek Performanslı Biyokütle ve Pellet Kazanı",
+      subtitleEn: "High-Performance Biomass & Pellet Boiler",
+      descTr: "DKK-Stoker Pro 800, sürdürülebilir enerji kaynaklarını en verimli şekilde ısıya dönüştürmek üzere geliştirilmiş yeni nesil stokerli biyokütle kazanıdır. Tarımsal atıklar, odun peletleri ve kömür parçacıklarını yüksek verimli bir yanma odasında yakar. Gelişmiş duman borusu tasarımı ve türbülatörler sayesinde maksimum ısı transferi sağlar.",
+      descEn: "DKK-Stoker Pro 800 is a new-generation biomass boiler developed to convert sustainable energy sources into heat in the most efficient way. It burns agricultural waste, wood pellets, and coal particles in a high-efficiency combustion chamber. It ensures maximum heat transfer with its advanced smoke tube design and turbulators.",
+      image: "https://lh3.googleusercontent.com/aida-public/AB6AXuCdYYIx90DGptMoyzRPscUg4LZ1vL6YNYoVwI_CCPzBCTyqP61T-aArazC-aXhoKUTb9mb8UyL9yeFZtdEmWX8sd-LBW9PT4Qc7kIF2i_tMUhr_TxblM3at6n5lpvttGTq8YnfzMvijBkmsXFrcTW6lgEVTxPTaEVdW3JXlw33UvMiAU3pL9aPyADQzL27KOjPgYjNQroSZB0lgMPou-oCoHwiK9fUsoZmvJeD5dwe_DkpWntbZaBlJg0E9ff-06DCvLCZah8Bcvwrb",
+      imageSub: "https://lh3.googleusercontent.com/aida-public/AB6AXuCrv-nzBqkCWhKNW4Q1IRFvZaDNOOXNVAxQwCxe5JTSlp-I7oHZWWbX9AIpuaypKzy6hh1sl0txxZhz7EIaxl42fu-HDLcJtfcS0ucB3ziqfyAtppbZnWyP_bbR6_9PrYWNzar_4Gpqco5-hW_l6-WZroHbKx-7I6v8GReQ5FaeBnbIVqcgh-p_6nkzZaoH4xTPnm9GLzSf5oY3EczLJ8Bacrsbqi46HxcmpuE3U37PZehZOx1F4PBnXa6D6PHE0_O1Pnlpi62vbhTH",
+      video: "https://cdn.pixabay.com/video/2019/11/14/29036-373151834_large.mp4",
+      chips: [
+        { labelTr: "Kapasite", labelEn: "Capacity", value: "800 kW" },
+        { labelTr: "Verim", labelEn: "Efficiency", value: "> 92%" },
+        { labelTr: "Basınç", labelEn: "Pressure", value: "12 Bar" },
+        { labelTr: "Yakıt", labelEn: "Fuel", value: "Biyokütle / Pellet" }
+      ],
+      specs: [
+        { labelTr: "Nominal Isı Gücü", labelEn: "Nominal Heat Output", value: "800 kW / 690.000 kcal/h" },
+        { labelTr: "Maksimum Basınç", labelEn: "Max Working Pressure", value: "12 Bar" },
+        { labelTr: "Kazan Verimi", labelEn: "Boiler Efficiency", value: "%92.4" },
+        { labelTr: "Yakıt Cinsi", labelEn: "Fuel Type", value: "Ahşap Pelet, Tarımsal Pelet, Fındık Kabuğu, Biyokütle" },
+        { labelTr: "Otomatik Yanma Kontrolü", labelEn: "Auto Combustion Control", value: "Oksijen Sensörlü (Lambda) Modülasyon" },
+        { labelTr: "Kül Boşaltma", labelEn: "Ash Removal", value: "Kül Sıkıştırmalı Vidalı Konveyör" },
+        { labelTr: "Baca Filtre Sistemi", labelEn: "Flue Filter System", value: "Çoklu Siklon Filtre Entegre" }
+      ],
+      featuresTr: [
+        "Lambda Oksijen Sensörü entegrasyonu ile kusursuz hava/yakıt oranı",
+        "Otomatik helezonlu yakıt besleme ve mekanik brülör temizleme",
+        "Maksimum ısı iletimi sağlayan özel türbülatörlü kazan boruları",
+        "Geri yanmayı önleyen çift kapaklı rotary valf emniyet sistemi",
+        "Mobil uygulama desteği ile her yerden sıcaklık ve yanma takibi"
+      ],
+      featuresEn: [
+        "Flawless air/fuel ratio via integrated Lambda Oxygen Sensor",
+        "Automatic screw feeder and mechanical burner grate self-cleaning",
+        "Special turbulator smoke tubes optimizing thermal conduction",
+        "Double-barrier rotary valve system preventing back-fire hazards",
+        "Mobile app support enabling remote monitoring of heat and settings"
+      ]
+    },
+    "dkk-termo-elite-2000": {
+      id: "dkk-termo-elite-2000",
+      category: "water",
+      categoryTr: "Sıcak Su",
+      categoryEn: "Hot Water",
+      titleTr: "DKK-Termo Elite 2000",
+      titleEn: "DKK-Termo Elite 2000",
+      subtitleTr: "Kızgın Su ve Yüksek Basınçlı Isıtma Sistemi",
+      subtitleEn: "Superheated Water & High-Pressure Heating System",
+      descTr: "DKK-Termo Elite 2000, ağır endüstriyel prosesler ve bölgesel ısıtma şebekeleri için tasarlanmış, 20 Bar basınca kadar çalışabilen kızgın su kazanıdır. Çift külhanlı veya tek külhanlı esnek konstrüksiyon seçenekleri, minimum ısıl stres oluşturan dizayn yapısı ve ultra düşük NOx brülör uyumluluğu ile çevre dostu ve uzun ömürlü bir yatırımdır.",
+      descEn: "The DKK-Termo Elite 2000 is a superheated water boiler designed for heavy industrial processes and district heating networks, capable of operating up to 20 Bar pressure. With options for single or twin furnace constructions, a design that minimizes thermal stress, and ultra-low NOx burner compatibility, it is an eco-friendly, long-lasting investment.",
+      image: "https://lh3.googleusercontent.com/aida-public/AB6AXuDd75ws6OuodYzZvp71P2lZbsTuxVF_BdKGCfugSDhzSOa8P5SK1K20m-x_D0yv4fGmMCp19N7hFyIDEKK9D0JpM_Kv7q7GDNRtdyiJ7cxyYt2XGi8XmdX_3bVv1UAo7Kx_Trrl7FrYdtTwKwJBPhlwbTPCfoWU2G7jRdEwghrwVBvsL9CXZPacvqKawly6PoO1lUGjO9A3cb2bTSu_lSxHvLUGwRGrCD0Nc0Ncd9ytJMOUxaEW6vRr50-KD59Dv6xcW7vF4Bcg6oqs",
+      imageSub: "https://lh3.googleusercontent.com/aida-public/AB6AXuBSFXFaeRybf1Vi8CYbC2yEKXXckg9uz1IRQ2aPOqlwgDZdHnEDp9yKjuKzdHPABS2w252o8Cb44cV91Q42C2enJwHwuBHmWU70f1Cih5CibQ2oRga35X3wYwTu_BMUjoyU9tcIpWW3JYeBDBh-ge8u-igpiffc6VLhDjczGwAMB7GfJEO3S590oxrRkdUythe833_wV3ZdJ0AdBqNyIA9x_gafGO6p4yY36H7Imh2TkCFa4DraU1Nx4YUpsI_qJ4umD_0ZPyzJjDa2",
+      video: "https://assets.mixkit.co/videos/preview/mixkit-flames-in-a-bonfire-in-the-night-8-large.mp4",
+      chips: [
+        { labelTr: "Kapasite", labelEn: "Capacity", value: "2.000 kW" },
+        { labelTr: "Sıcaklık", labelEn: "Max Temp", value: "130°C" },
+        { labelTr: "Verim", labelEn: "Efficiency", value: "> 93%" },
+        { labelTr: "Basınç", labelEn: "Pressure", value: "20 Bar" }
+      ],
+      specs: [
+        { labelTr: "Nominal Isı Gücü", labelEn: "Nominal Heat Output", value: "2.000 kW / 1.720.000 kcal/h" },
+        { labelTr: "Maksimum Basınç", labelEn: "Max Working Pressure", value: "20 Bar" },
+        { labelTr: "Kazan Verimi", labelEn: "Boiler Efficiency", value: "%93.5 (Ekonomizer ile %95.8)" },
+        { labelTr: "Maks. Çıkış Sıcaklığı", labelEn: "Max Exit Temp", value: "130 °C (Kızgın Su)" },
+        { labelTr: "Gövde Yapısı", labelEn: "Body Structure", value: "Isıl Serbest Hareketli Silindirik Kazan" },
+        { labelTr: "Uyumlu Yakıtlar", labelEn: "Compatible Fuels", value: "Doğalgaz, LPG, Motorin, Ağır Yağ, Gaz/Sıvı Çift Yakıt" },
+        { labelTr: "Test Basıncı", labelEn: "Test Pressure", value: "30 Bar" }
+      ],
+      featuresTr: [
+        "Isıl gerilmeleri tamamen absorbe eden asılı esnek iç konstrüksiyon tasarımı",
+        "Entegre yoğuşmalı veya yoğuşmasız çelik ekonomizer ile maksimum ısıl verim",
+        "PLC kontrollü otomatik yüzey ve dip blöf sistemleri ile kusursuz su kalitesi",
+        "Düşük NOx brülör montajına tam uyumlu geniş yanma hücresi hacmi",
+        "Çift emniyet vanası, seviye vericileri ve akıllı otomasyon güvenlik zinciri"
+      ],
+      featuresEn: [
+        "Suspended flexible internal design fully absorbing thermal expansion stress",
+        "Maximum efficiency with integrated condensing or standard steel economizer",
+        "PLC-controlled automated surface & bottom blowdown systems for water purity",
+        "Ample furnace volume perfectly compatible with ultra-low NOx burners",
+        "Double safety relief valves, radar level transmitters, and smart safety chain"
+      ]
+    },
+    "dkk-endustri-master": {
+      id: "dkk-endustri-master",
+      category: "custom",
+      categoryTr: "Özel",
+      categoryEn: "Custom",
+      titleTr: "DKK-Endüstri Master",
+      titleEn: "DKK-Industry Master",
+      subtitleTr: "Mega Kapasiteli Kombine Endüstriyel Kazan",
+      subtitleEn: "Mega Capacity Combined Industrial Boiler",
+      descTr: "Mega ölçekli endüstriyel tesisler, rafineriler ve enerji santralleri için 5 MW ve üzeri kapasitelerde tasarlanmış amiral gemisi kalorifer ve buhar kazanımızdır. Çoklu yakıt (doğalgaz, biyokütle, atık ısı) yakabilme özelliğiyle maksimum enerji esnekliği sağlar. Yüksek verimli yoğuşma teknolojisiyle donatılmıştır.",
+      descEn: "Our flagship boiler designed for mega-scale industrial plants, refineries, and power plants with capacities of 5 MW and above. It provides maximum energy flexibility with the ability to burn multiple fuels (natural gas, biomass, waste heat). Equipped with high-efficiency condensation technology.",
+      image: "https://lh3.googleusercontent.com/aida-public/AB6AXuBSFXFaeRybf1Vi8CYbC2yEKXXckg9uz1IRQ2aPOqlwgDZdHnEDp9yKjuKzdHPABS2w252o8Cb44cV91Q42C2enJwHwuBHmWU70f1Cih5CibQ2oRga35X3wYwTu_BMUjoyU9tcIpWW3JYeBDBh-ge8u-igpiffc6VLhDjczGwAMB7GfJEO3S590oxrRkdUythe833_wV3ZdJ0AdBqNyIA9x_gafGO6p4yY36H7Imh2TkCFa4DraU1Nx4YUpsI_qJ4umD_0ZPyzJjDa2",
+      imageSub: "https://lh3.googleusercontent.com/aida-public/AB6AXuCdYYIx90DGptMoyzRPscUg4LZ1vL6YNYoVwI_CCPzBCTyqP61T-aArazC-aXhoKUTb9mb8UyL9yeFZtdEmWX8sd-LBW9PT4Qc7kIF2i_tMUhr_TxblM3at6n5lpvttGTq8YnfzMvijBkmsXFrcTW6lgEVTxPTaEVdW3JXlw33UvMiAU3pL9aPyADQzL27KOjPgYjNQroSZB0lgMPou-oCoHwiK9fUsoZmvJeD5dwe_DkpWntbZaBlJg0E9ff-06DCvLCZah8Bcvwrb",
+      video: "https://assets.mixkit.co/videos/preview/mixkit-welding-sparks-close-up-42031-large.mp4",
+      chips: [
+        { labelTr: "Kapasite", labelEn: "Capacity", value: "5+ MW" },
+        { labelTr: "Çalışma", labelEn: "Operation", value: "24/7" },
+        { labelTr: "Standart", labelEn: "Standard", value: "EN/PED" },
+        { labelTr: "Yakıt", labelEn: "Fuel", value: "Çok Yakıtlı" }
+      ],
+      specs: [
+        { labelTr: "Nominal Isı Gücü", labelEn: "Nominal Heat Output", value: "5.000+ kW / 4.300.000+ kcal/h" },
+        { labelTr: "Çalışma Şekli", labelEn: "Operation Scheme", value: "24/7 Tam Otomatik Kesintisiz" },
+        { labelTr: "Kazan Verimi", labelEn: "Boiler Efficiency", value: "Yoğuşmalı Ekonomizer Entegrasyonu ile %96.2" },
+        { labelTr: "Yakıt Alternatifleri", labelEn: "Fuel Alternatives", value: "Doğalgaz, Katı Yakıt, Kojenerasyon Atık Isı Entegrasyonu" },
+        { labelTr: "Tasarım Normu", labelEn: "Design Norm", value: "EN 12953 / CE Basınçlı Ekipmanlar Direktifi" },
+        { labelTr: "İzleme Altyapısı", labelEn: "Monitoring Tech", value: "Bulut Tabanlı Web/Mobil Uzaktan SCADA Erişimi" }
+      ],
+      featuresTr: [
+        "Büyük ölçekli kombine ısıtma ve kojenerasyon projelerine tam entegrasyon",
+        "Çift külhan yapısıyla yarım yüklerde bile yüksek verimli çalışabilme imkanı",
+        "Akustik ve rezonans susturucular ile son derece sessiz çalışma konsepti",
+        "Hızlı devreye girme ve yüksek ani buharlaşma/ısınma toleransı",
+        "Küresel ağ üzerinden 24/7 fabrika mühendisleri tarafından izlenebilme desteği"
+      ],
+      featuresEn: [
+        "Seamless integration in large-scale combined heating and cogeneration systems",
+        "Twin-furnace configuration enabling high-efficiency load modulation",
+        "Highly silent operations with integrated acoustic silencers and vibration pads",
+        "Ultra-fast startup and high tolerance for rapid expansion and peak heating demands",
+        "Global telemetry supporting 24/7 diagnostics by factory engineers remotely"
+      ]
+    }
+  };
+
+  // Get active product ID from URL
+  function getProductIdFromUrl() {
+    const params = new URLSearchParams(window.location.search);
+    let pId = params.get('product');
+    if (!pId || !products[pId]) {
+      pId = "dkk-solid-500"; // Default fallback
+    }
+    return pId;
+  }
+
+  // Load and Render Active Product Details
+  function renderProductDetails() {
+    const pId = getProductIdFromUrl();
+    const product = products[pId];
+    const lang = localStorage.getItem('lang') || 'tr';
+
+    // Set page title and breadcrumbs
+    const titleText = (lang === 'tr' ? product.titleTr : product.titleEn) + " - Doğa Kalorifer Kazan";
+    document.title = titleText;
+    document.getElementById('breadcrumb-product-name').textContent = lang === 'tr' ? product.titleTr : product.titleEn;
+
+    // Set textual details
+    document.getElementById('detail-title').textContent = lang === 'tr' ? product.titleTr : product.titleEn;
+    document.getElementById('detail-subtitle').textContent = lang === 'tr' ? product.subtitleTr : product.subtitleEn;
+    document.getElementById('detail-description').textContent = lang === 'tr' ? product.descTr : product.descEn;
+    
+    // Set category badge
+    const badge = document.getElementById('detail-category-badge');
+    badge.textContent = lang === 'tr' ? product.categoryTr : product.categoryEn;
+
+    // Load Main Image & Thumbnails
+    const mainImg = document.getElementById('main-product-image');
+    mainImg.src = product.image;
+    mainImg.alt = lang === 'tr' ? product.titleTr : product.titleEn;
+
+    const thumb1 = document.getElementById('thumb-image-1');
+    thumb1.src = product.image;
+
+    const thumb2Btn = document.getElementById('tab-thumb-2');
+    const thumb2 = document.getElementById('thumb-image-2');
+    if (product.imageSub) {
+      thumb2.src = product.imageSub;
+      thumb2Btn.classList.remove('hidden');
+    } else {
+      thumb2Btn.classList.add('hidden');
+    }
+
+    // Set Video
+    const videoSource = document.getElementById('video-source');
+    const videoEl = document.getElementById('detail-video');
+    if (product.video) {
+      videoSource.src = product.video;
+      videoEl.load();
+      document.getElementById('tab-video').classList.remove('hidden');
+    } else {
+      document.getElementById('tab-video').classList.add('hidden');
+    }
+
+    // Render Specs Chips (4 main specs at hero)
+    const chipsContainer = document.getElementById('detail-chips-grid');
+    chipsContainer.innerHTML = '';
+    product.chips.forEach(chip => {
+      const label = lang === 'tr' ? chip.labelTr : chip.labelEn;
+      const chipHtml = `
+        <div class="glass-card rounded-lg p-3 text-center border border-outline-variant/30 flex flex-col justify-center min-h-[72px]">
+          <span class="font-label-sm text-[9px] sm:text-[10px] text-on-surface-variant uppercase tracking-widest mb-1 leading-none">${label}</span>
+          <span class="font-headline-md text-[13px] sm:text-[16px] text-primary font-bold leading-tight break-words">${chip.value}</span>
+        </div>
+      `;
+      chipsContainer.innerHTML += chipHtml;
+    });
+
+    // Render Detailed Specs Table
+    const tableBody = document.getElementById('specs-table-body');
+    tableBody.innerHTML = '';
+    product.specs.forEach(spec => {
+      const label = lang === 'tr' ? spec.labelTr : spec.labelEn;
+      const rowHtml = `
+        <tr class="hover:bg-surface-container/30 transition-colors">
+          <td class="py-2.5 px-2.5 sm:px-4 font-semibold text-on-surface w-1/2 border-r border-outline-variant/10 text-xs sm:text-sm">${label}</td>
+          <td class="py-2.5 px-2.5 sm:px-4 text-on-surface-variant w-1/2 text-xs sm:text-sm">${spec.value}</td>
+        </tr>
+      `;
+      tableBody.innerHTML += rowHtml;
+    });
+
+    // Render Key Features List
+    const featuresContainer = document.getElementById('features-list-container');
+    featuresContainer.innerHTML = '';
+    const featuresList = lang === 'tr' ? product.featuresTr : product.featuresEn;
+    featuresList.forEach(feat => {
+      const featHtml = `
+        <div class="flex items-start gap-3 bg-surface-container/20 rounded-lg p-4 border border-outline-variant/10 hover:border-secondary/20 transition-all">
+          <span class="material-symbols-outlined text-secondary shrink-0 text-[18px] icon-filled mt-0.5">local_fire_department</span>
+          <span class="font-body-md text-body-md text-on-surface-variant">${feat}</span>
+        </div>
+      `;
+      featuresContainer.innerHTML += featHtml;
+    });
+
+    // Pre-fill Subject field in Quote Form
+    const pName = lang === 'tr' ? product.titleTr : product.titleEn;
+    document.getElementById('contact-subject').value = `${pName} - ${lang === 'tr' ? 'Fiyat Teklifi' : 'Price Quote'}`;
+
+    // Render Similar Products Grid
+    renderSimilarProducts(product.category, pId, lang);
+
+    // Initial state: close video and show main image
+    closeVideo();
+  }
+
+  // Render 3 Similar Products in Grid
+  function renderSimilarProducts(category, activeId, lang) {
+    const grid = document.getElementById('similar-grid');
+    grid.innerHTML = '';
+    
+    // Find products in same category first, then fill with others if less than 3
+    let candidates = Object.values(products).filter(p => p.id !== activeId);
+    let matched = candidates.filter(p => p.category === category);
+    let rest = candidates.filter(p => p.category !== category);
+    
+    // Merge list, prioritizing same category
+    let similar = [...matched, ...rest].slice(0, 3);
+    
+    similar.forEach(p => {
+      const title = lang === 'tr' ? p.titleTr : p.titleEn;
+      const subtitle = lang === 'tr' ? p.subtitleTr : p.subtitleEn;
+      const capacityLabel = lang === 'tr' ? 'Kapasite' : 'Capacity';
+      const effLabel = lang === 'tr' ? 'Verimlilik' : 'Efficiency';
+      const capValue = p.chips[0].value;
+      const effValue = p.chips[2] ? p.chips[2].value : (p.chips[1] ? p.chips[1].value : '> 88%');
+      
+      const cardHtml = `
+        <article class="product-card glass-card rounded-xl overflow-hidden flex flex-col reveal">
+          <div class="h-48 bg-surface-container relative overflow-hidden">
+            <img src="${p.image}" alt="${title}" class="w-full h-full object-cover opacity-80 hover:scale-105 transition-transform duration-700"/>
+            <div class="absolute inset-0 bg-gradient-to-t from-[#060e1e] to-transparent"></div>
+          </div>
+          <div class="p-6 flex flex-col flex-grow gap-4">
+            <div>
+              <span class="text-secondary font-label-sm text-[10px] uppercase tracking-wider block mb-1">${lang === 'tr' ? p.categoryTr : p.categoryEn}</span>
+              <h4 class="font-headline-md text-[18px] text-on-surface font-bold mb-1">${title}</h4>
+              <p class="font-body-md text-body-md text-on-surface-variant line-clamp-2">${subtitle}</p>
+            </div>
+            
+            <div class="grid grid-cols-2 gap-4 py-3 border-y border-outline-variant/20 mt-auto">
+              <div>
+                <span class="block font-label-sm text-[10px] text-on-surface-variant uppercase tracking-wider mb-0.5">${capacityLabel}</span>
+                <span class="font-body-md text-body-md text-primary font-semibold">${capValue}</span>
+              </div>
+              <div>
+                <span class="block font-label-sm text-[10px] text-on-surface-variant uppercase tracking-wider mb-0.5">${effLabel}</span>
+                <span class="font-body-md text-body-md text-on-surface font-semibold">${effValue}</span>
+              </div>
+            </div>
+
+            <a href="product-detail.html?product=${p.id}" onclick="smoothLoadProduct(event, '${p.id}')" class="w-full py-2.5 border border-outline-variant text-on-surface font-label-sm text-label-sm rounded hover:bg-surface-container hover:border-secondary hover:text-secondary transition-all flex justify-center items-center gap-2 group">
+              <span>${lang === 'tr' ? 'Ürünü İncele' : 'View Product'}</span>
+              <span class="material-symbols-outlined text-[16px] group-hover:translate-x-1 transition-transform">arrow_forward</span>
+            </a>
+          </div>
+        </article>
+      `;
+      grid.innerHTML += cardHtml;
+    });
+
+    // Reveal animation check
+    if (typeof revealOnScroll === 'function') {
+      setTimeout(revealOnScroll, 100);
+    }
+  }
+
+  // Smooth Navigation within Detail Page
+  function smoothLoadProduct(e, id) {
+    if (window.location.protocol === 'file:') {
+      // Allow standard href navigation on local file files to prevent SecurityError
+      return;
+    }
+    e.preventDefault();
+    try {
+      window.history.pushState(null, '', `product-detail.html?product=${id}`);
+      renderProductDetails();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    } catch (err) {
+      window.location.href = `product-detail.html?product=${id}`;
+    }
+  }
+
+  // Media Gallery Switcher
+  function switchMedia(type) {
+    const mainImg = document.getElementById('main-image-container');
+    const mainVid = document.getElementById('main-video-container');
+    const video = document.getElementById('detail-video');
+    
+    // Reset tabs active styles
+    document.querySelectorAll('#media-tabs button').forEach(btn => {
+      btn.classList.remove('border-secondary', 'border-primary', 'bg-[#8b1e2d]/20');
+      btn.classList.add('border-outline-variant/50');
+    });
+
+    if (type === 'image') {
+      mainImg.classList.remove('hidden');
+      mainVid.classList.add('hidden');
+      video.pause();
+      
+      const pId = getProductIdFromUrl();
+      document.getElementById('main-product-image').src = products[pId].image;
+      document.getElementById('tab-thumb-1').classList.add('border-secondary');
+      document.getElementById('tab-thumb-1').classList.remove('border-outline-variant/50');
+    } else if (type === 'image-sub') {
+      mainImg.classList.remove('hidden');
+      mainVid.classList.add('hidden');
+      video.pause();
+      
+      const pId = getProductIdFromUrl();
+      document.getElementById('main-product-image').src = products[pId].imageSub;
+      document.getElementById('tab-thumb-2').classList.add('border-secondary');
+      document.getElementById('tab-thumb-2').classList.remove('border-outline-variant/50');
+    } else if (type === 'video') {
+      mainImg.classList.add('hidden');
+      mainVid.classList.remove('hidden');
+      document.getElementById('tab-video').classList.add('border-secondary', 'bg-[#8b1e2d]/20');
+      document.getElementById('tab-video').classList.remove('border-outline-variant/50');
+      video.play().catch(() => {});
+    }
+  }
+
+  function closeVideo() {
+    const mainImg = document.getElementById('main-image-container');
+    const mainVid = document.getElementById('main-video-container');
+    const video = document.getElementById('detail-video');
+    mainImg.classList.remove('hidden');
+    mainVid.classList.add('hidden');
+    video.pause();
+    
+    document.querySelectorAll('#media-tabs button').forEach(btn => {
+      btn.classList.remove('border-secondary', 'bg-[#8b1e2d]/20');
+      btn.classList.add('border-outline-variant/50');
+    });
+    document.getElementById('tab-thumb-1').classList.add('border-secondary');
+    document.getElementById('tab-thumb-1').classList.remove('border-outline-variant/50');
+  }
+
+  // Scroll to Form
+  function scrollToContact() {
+    document.getElementById('quote-form-section').scrollIntoView({ behavior: 'smooth' });
+    document.getElementById('contact-name').focus();
+  }
+
+  // Form Submission
+  function handleFormSubmit(event) {
+    event.preventDefault();
+    document.getElementById('form-success-msg').classList.remove('hidden');
+    event.target.reset();
+    setTimeout(() => {
+      document.getElementById('form-success-msg').classList.add('hidden');
+    }, 5000);
+  }
+
+  // Listen to Language Change Events
+  window.addEventListener('langChanged', () => {
+    renderProductDetails();
+  });
+
+  // Initial Boot
+  document.addEventListener('DOMContentLoaded', () => {
+    renderProductDetails();
+  });
+</script>
+</body>
+</html>

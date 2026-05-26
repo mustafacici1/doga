@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html class="dark" lang="tr">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Ürünler - Doğa Kalorifer Kazan</title>
+<meta name="description" content="Doğa Kalorifer Kazan ürün kataloğu - Endüstriyel kazan ve ısı transfer sistemleri."/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="shared.css"/>
+<script id="tailwind-config">
+  tailwind.config={darkMode:"class",theme:{extend:{colors:{"tertiary":"#bcc7dd","on-background":"#dbe2f9","on-secondary":"#680017","secondary-fixed":"#ffdada","surface-dim":"#0b1323","on-primary-container":"#7583a3","error-container":"#93000a","on-secondary-fixed-variant":"#881c2b","secondary-fixed-dim":"#ffb3b4","secondary":"#ffb3b4","on-surface":"#dbe2f9","primary-fixed":"#d8e2ff","inverse-surface":"#dbe2f9","surface-bright":"#31394b","inverse-on-surface":"#293042","surface-container-highest":"#2d3546","surface-container":"#181f30","on-tertiary-fixed":"#111c2c","on-error-container":"#ffdad6","on-surface-variant":"#c5c6ce","inverse-primary":"#505e7d","on-secondary-fixed":"#40000b","on-tertiary-container":"#788498","error":"#ffb4ab","tertiary-fixed":"#d8e3fa","surface":"#0b1323","surface-container-low":"#141b2c","tertiary-fixed-dim":"#bcc7dd","outline-variant":"#44474d","on-error":"#690005","on-secondary-container":"#ff9da1","on-tertiary":"#263142","on-tertiary-fixed-variant":"#3c475a","background":"#0b1323","primary":"#b8c6ea","outline":"#8f9098","surface-tint":"#b8c6ea","surface-variant":"#2d3546","secondary-container":"#8b1e2d","on-primary-fixed-variant":"#384764","on-primary-fixed":"#0b1b36","on-primary":"#22304c","surface-container-lowest":"#060e1e","primary-container":"#0a1a35","primary-fixed-dim":"#b8c6ea","surface-container-high":"#222a3b","tertiary-container":"#101b2c"},borderRadius:{"DEFAULT":"0.125rem","lg":"0.25rem","xl":"0.5rem","full":"0.75rem"},spacing:{"margin-desktop":"64px","margin-mobile":"20px","gutter":"24px","unit":"8px","container-max":"1440px"},fontFamily:{"headline-lg-mobile":["Montserrat"],"display-lg":["Montserrat"],"body-lg":["Inter"],"label-sm":["Inter"],"headline-lg":["Montserrat"],"headline-md":["Montserrat"],"body-md":["Inter"]},fontSize:{"headline-lg-mobile":["32px",{"lineHeight":"40px","fontWeight":"700"}],"display-lg":["64px",{"lineHeight":"72px","letterSpacing":"-0.02em","fontWeight":"800"}],"body-lg":["18px",{"lineHeight":"28px","fontWeight":"400"}],"label-sm":["12px",{"lineHeight":"16px","letterSpacing":"0.05em","fontWeight":"600"}],"headline-lg":["40px",{"lineHeight":"48px","letterSpacing":"-0.01em","fontWeight":"700"}],"headline-md":["24px",{"lineHeight":"32px","fontWeight":"600"}],"body-md":["16px",{"lineHeight":"24px","fontWeight":"400"}]}}}}
+</script>
+</head>
+<body class="bg-background text-on-background antialiased min-h-screen flex flex-col selection:bg-secondary-container selection:text-on-surface overflow-x-hidden">
+
+<!-- Mobile Overlay -->
+<div id="mobile-overlay" class="fixed inset-0 bg-black/60 z-40 backdrop-blur-sm" onclick="closeMobileMenu()"></div>
+<!-- Mobile Menu -->
+<div id="mobile-menu" class="fixed top-0 right-0 h-full w-80 z-50 bg-surface-container-lowest border-l border-outline-variant/30 flex flex-col">
+  <div class="flex justify-between items-center p-6 border-b border-outline-variant/30">
+    <span class="font-headline-md text-headline-md font-bold text-on-surface">Menü</span>
+    <button onclick="closeMobileMenu()" class="text-on-surface-variant hover:text-on-surface transition-colors"><span class="material-symbols-outlined">close</span></button>
+  </div>
+  <nav class="flex flex-col p-6 gap-2 flex-grow">
+    <a href="index.html" class="mobile-nav-link text-on-surface-variant font-medium font-label-sm text-label-sm uppercase py-3 px-4 rounded hover:bg-surface-container hover:text-primary transition-all" data-tr="Ana Sayfa" data-en="Home">Ana Sayfa</a>
+    <a href="products.html" class="mobile-nav-link text-primary font-bold font-label-sm text-label-sm uppercase py-3 px-4 rounded bg-secondary-container/20 border border-secondary-container/40" data-tr="Ürünler" data-en="Products">Ürünler</a>
+    <a href="production.html" class="mobile-nav-link text-on-surface-variant font-medium font-label-sm text-label-sm uppercase py-3 px-4 rounded hover:bg-surface-container hover:text-primary transition-all" data-tr="Üretim" data-en="Production">Üretim</a>
+    <a href="about.html" class="mobile-nav-link text-on-surface-variant font-medium font-label-sm text-label-sm uppercase py-3 px-4 rounded hover:bg-surface-container hover:text-primary transition-all" data-tr="Hakkımızda" data-en="About Us">Hakkımızda</a>
+    <a href="references.html" class="mobile-nav-link text-on-surface-variant font-medium font-label-sm text-label-sm uppercase py-3 px-4 rounded hover:bg-surface-container hover:text-primary transition-all" data-tr="Referanslar" data-en="References">Referanslar</a>
+    <a href="index.html#contact" class="mobile-nav-link text-on-surface-variant font-medium font-label-sm text-label-sm uppercase py-3 px-4 rounded hover:bg-surface-container hover:text-primary transition-all" data-tr="İletişim" data-en="Contact">İletişim</a>
+  </nav>
+  <div class="p-6 border-t border-outline-variant/30 flex flex-col gap-3">
+    <div class="flex gap-2">
+      <button onclick="setLang('tr')" id="mobile-lang-tr" class="lang-btn flex-1 justify-center active"><span class="flag">🇹🇷</span><span class="font-label-sm text-label-sm text-on-surface">TR</span></button>
+      <button onclick="setLang('en')" id="mobile-lang-en" class="lang-btn flex-1 justify-center"><span class="flag">🇬🇧</span><span class="font-label-sm text-label-sm text-on-surface">EN</span></button>
+    </div>
+    <button class="btn-primary text-white font-label-sm text-label-sm uppercase px-6 py-3 rounded w-full i18n" data-tr="Teklif Al" data-en="Get Quote">Teklif Al</button>
+  </div>
+</div>
+
+<!-- Navbar -->
+<nav class="fixed top-0 w-full z-30 bg-surface/80 backdrop-blur-xl border-b border-outline-variant/30" id="navbar">
+  <div class="flex justify-between items-center px-5 md:px-16 py-4 max-w-[1440px] mx-auto">
+    <a href="index.html" class="flex items-center gap-2 group">
+      <div class="w-9 h-9 bg-secondary-container rounded flex items-center justify-center group-hover:shadow-[0_0_15px_rgba(139,30,45,0.5)] transition-all">
+        <span class="material-symbols-outlined text-secondary icon-filled text-[20px]">local_fire_department</span>
+      </div>
+      <span class="font-headline-md text-headline-md font-bold tracking-tighter text-on-surface">Doğa <span class="text-secondary">Kalorifer</span></span>
+    </a>
+    <ul class="hidden md:flex gap-8 items-center">
+      <li><a href="index.html" class="nav-link text-on-surface-variant font-medium font-label-sm text-label-sm uppercase hover:text-primary transition-colors i18n" data-tr="Ana Sayfa" data-en="Home">Ana Sayfa</a></li>
+      <li><a href="products.html" class="nav-link active text-primary font-bold font-label-sm text-label-sm uppercase i18n" data-tr="Ürünler" data-en="Products">Ürünler</a></li>
+      <li><a href="production.html" class="nav-link text-on-surface-variant font-medium font-label-sm text-label-sm uppercase hover:text-primary transition-colors i18n" data-tr="Üretim" data-en="Production">Üretim</a></li>
+      <li><a href="about.html" class="nav-link text-on-surface-variant font-medium font-label-sm text-label-sm uppercase hover:text-primary transition-colors i18n" data-tr="Hakkımızda" data-en="About">Hakkımızda</a></li>
+      <li><a href="references.html" class="nav-link text-on-surface-variant font-medium font-label-sm text-label-sm uppercase hover:text-primary transition-colors i18n" data-tr="Referanslar" data-en="References">Referanslar</a></li>
+      <li><a href="index.html#contact" class="nav-link text-on-surface-variant font-medium font-label-sm text-label-sm uppercase hover:text-primary transition-colors i18n" data-tr="İletişim" data-en="Contact">İletişim</a></li>
+    </ul>
+    <div class="hidden md:flex items-center gap-3">
+      <div class="flex items-center gap-1 bg-surface-container/60 rounded-lg p-1 border border-outline-variant/30">
+        <button onclick="setLang('tr')" id="lang-tr" class="lang-btn active"><span class="flag">🇹🇷</span><span class="font-label-sm text-label-sm text-on-surface text-[11px]">TR</span></button>
+        <button onclick="setLang('en')" id="lang-en" class="lang-btn"><span class="flag">🇬🇧</span><span class="font-label-sm text-label-sm text-on-surface text-[11px]">EN</span></button>
+      </div>
+      <button class="btn-primary text-white font-label-sm text-label-sm uppercase px-6 py-2.5 rounded i18n" data-tr="Teklif Al" data-en="Get Quote">Teklif Al</button>
+    </div>
+    <button class="md:hidden text-on-surface p-2 hover:text-secondary transition-colors" onclick="openMobileMenu()"><span class="material-symbols-outlined">menu</span></button>
+  </div>
+</nav>
+
+<main class="flex-grow flex flex-col pt-[72px]">
+
+  <!-- Header -->
+  <section class="py-16 md:py-24 px-5 md:px-16 max-w-[1440px] mx-auto w-full">
+    <div class="flex flex-col md:flex-row justify-between items-end gap-8 border-b border-outline-variant/30 pb-12">
+      <div class="reveal">
+        <div class="flex items-center gap-4 mb-4">
+          <div class="w-12 h-0.5 bg-secondary"></div>
+          <span class="font-label-sm text-label-sm text-secondary uppercase tracking-widest i18n" data-tr="Ürün Kataloğu" data-en="Product Catalog">Ürün Kataloğu</span>
+        </div>
+        <h1 class="font-headline-lg-mobile text-headline-lg-mobile md:font-display-lg md:text-display-lg text-on-surface mb-4 i18n" data-tr="Endüstriyel Çözümler" data-en="Industrial Solutions">Endüstriyel Çözümler</h1>
+        <p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl i18n"
+          data-tr="Zorlu endüstriyel ortamlarda maksimum performans ve dayanıklılık için mühendislenmiş yüksek verimli termal sistemler keşfedin."
+          data-en="Discover our range of high-efficiency thermal systems engineered for maximum performance and durability in demanding industrial environments.">
+          Zorlu endüstriyel ortamlarda maksimum performans ve dayanıklılık için mühendislenmiş yüksek verimli termal sistemler keşfedin.
+        </p>
+      </div>
+      <!-- Search & Filter -->
+      <div class="w-full md:w-96 reveal delay-200">
+        <div class="relative mb-4">
+          <span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-on-surface-variant icon-filled text-[20px]">search</span>
+          <input id="search-input" type="text" class="w-full bg-[#070F1F] border border-outline-variant/50 rounded text-on-surface py-3 pl-12 pr-4 focus:outline-none input-glow-focus transition-all placeholder:text-on-surface-variant/50 font-body-md text-body-md"
+            placeholder="Ürün ara..." oninput="filterProducts(this.value)"/>
+        </div>
+        <div class="flex overflow-x-auto no-scrollbar gap-2 pb-1" id="filter-buttons">
+          <button onclick="setFilter('all')" class="filter-btn active whitespace-nowrap px-4 py-2 bg-secondary text-on-secondary rounded font-label-sm text-label-sm border border-secondary transition-all i18n" data-tr="Tümü" data-en="All">Tümü</button>
+          <button onclick="setFilter('solid')" class="filter-btn whitespace-nowrap px-4 py-2 bg-transparent text-on-surface-variant border border-outline-variant/50 rounded font-label-sm text-label-sm hover:border-primary hover:text-primary transition-all i18n" data-tr="Katı Yakıt" data-en="Solid Fuel">Katı Yakıt</button>
+          <button onclick="setFilter('water')" class="filter-btn whitespace-nowrap px-4 py-2 bg-transparent text-on-surface-variant border border-outline-variant/50 rounded font-label-sm text-label-sm hover:border-primary hover:text-primary transition-all i18n" data-tr="Sıcak Su" data-en="Hot Water">Sıcak Su</button>
+          <button onclick="setFilter('custom')" class="filter-btn whitespace-nowrap px-4 py-2 bg-transparent text-on-surface-variant border border-outline-variant/50 rounded font-label-sm text-label-sm hover:border-primary hover:text-primary transition-all i18n" data-tr="Özel" data-en="Custom">Özel</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Product Grid -->
+  <section class="px-5 md:px-16 pb-24 max-w-[1440px] mx-auto w-full">
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6" id="product-grid">
+
+      <!-- Card 1 -->
+      <article class="product-card glass-card rounded-xl overflow-hidden flex flex-col reveal" data-category="solid" data-name-tr="DKK-Solid Serisi 500" data-name-en="DKK-Solid Series 500">
+        <a href="product-detail.html?product=dkk-solid-500" class="h-56 bg-surface-container relative overflow-hidden block">
+          <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCrv-nzBqkCWhKNW4Q1IRFvZaDNOOXNVAxQwCxe5JTSlp-I7oHZWWbX9AIpuaypKzy6hh1sl0txxZhz7EIaxl42fu-HDLcJtfcS0ucB3ziqfyAtppbZnWyP_bbR6_9PrYWNzar_4Gpqco5-hW_l6-WZroHbKx-7I6v8GReQ5FaeBnbIVqcgh-p_6nkzZaoH4xTPnm9GLzSf5oY3EczLJ8Bacrsbqi46HxcmpuE3U37PZehZOx1F4PBnXa6D6PHE0_O1Pnlpi62vbhTH"
+            alt="DKK-Solid Series 500" class="w-full h-full object-cover opacity-80 hover:scale-105 transition-transform duration-700"/>
+          <div class="absolute inset-0 bg-gradient-to-t from-[#060e1e] to-transparent"></div>
+          <div class="absolute top-4 left-4 glass-panel px-3 py-1 rounded-full flex items-center gap-2">
+            <div class="w-2 h-2 bg-secondary rounded-full animate-pulse-glow"></div>
+            <span class="font-label-sm text-label-sm text-on-surface i18n" data-tr="Yüksek Talep" data-en="High Demand">Yüksek Talep</span>
+          </div>
+        </a>
+        <div class="p-6 flex flex-col flex-grow gap-4">
+          <div>
+            <a href="product-detail.html?product=dkk-solid-500" class="hover:text-primary transition-colors block">
+              <h3 class="font-headline-md text-headline-md text-on-surface mb-2 i18n" data-tr="DKK-Solid Serisi 500" data-en="DKK-Solid Series 500">DKK-Solid Serisi 500</h3>
+            </a>
+            <p class="font-body-md text-body-md text-on-surface-variant line-clamp-2 i18n"
+              data-tr="Otomatik kül tahliyeli, büyük ölçekli endüstriyel ısıtma uygulamaları için ağır hizmet katı yakıt kazanı."
+              data-en="Heavy-duty solid fuel boiler for large-scale industrial heating applications with automated ash removal.">
+              Otomatik kül tahliyeli, büyük ölçekli endüstriyel ısıtma uygulamaları için ağır hizmet katı yakıt kazanı.
+            </p>
+          </div>
+          <div class="grid grid-cols-2 gap-4 py-4 border-y border-outline-variant/20 mt-auto">
+            <div>
+              <span class="block font-label-sm text-label-sm text-on-surface-variant mb-1 i18n" data-tr="Kapasite" data-en="Capacity">Kapasite</span>
+              <span class="font-body-lg text-body-lg text-primary font-semibold">500.000 kcal/h</span>
+            </div>
+            <div>
+              <span class="block font-label-sm text-label-sm text-on-surface-variant mb-1 i18n" data-tr="Verimlilik" data-en="Efficiency">Verimlilik</span>
+              <span class="font-body-lg text-body-lg text-on-surface font-semibold">&gt; 88%</span>
+            </div>
+          </div>
+          <div class="grid grid-cols-2 gap-3">
+            <div class="glass-panel rounded-lg p-3">
+              <div class="font-label-sm text-label-sm text-on-surface-variant mb-1 i18n" data-tr="Yakıt" data-en="Fuel">Yakıt</div>
+              <div class="font-body-md text-body-md text-on-surface i18n" data-tr="Kömür / Pellet" data-en="Coal / Pellet">Kömür / Pellet</div>
+            </div>
+            <div class="glass-panel rounded-lg p-3">
+              <div class="font-label-sm text-label-sm text-on-surface-variant mb-1 i18n" data-tr="Max Basınç" data-en="Max Pressure">Max Basınç</div>
+              <div class="font-body-md text-body-md text-on-surface">10 Bar</div>
+            </div>
+          </div>
+          <div class="grid grid-cols-2 gap-3 mt-auto">
+            <a href="product-detail.html?product=dkk-solid-500" class="py-3 border border-secondary text-secondary hover:bg-secondary/10 font-label-sm text-label-sm rounded transition-all flex justify-center items-center gap-1.5 group text-center">
+              <span class="i18n" data-tr="İncele" data-en="Details">İncele</span>
+            </a>
+            <a href="product-detail.html?product=dkk-solid-500#quote-form-section" class="py-3 bg-secondary text-on-secondary hover:shadow-[0_0_15px_rgba(139,30,45,0.4)] font-label-sm text-label-sm rounded transition-all flex justify-center items-center gap-1.5 group font-semibold text-center">
+              <span class="i18n" data-tr="Teklif Al" data-en="Get Quote">Teklif Al</span>
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Card 2 -->
+      <article class="product-card glass-card rounded-xl overflow-hidden flex flex-col reveal delay-100" data-category="water" data-name-tr="DKK-Aqua Max 1200" data-name-en="DKK-Aqua Max 1200">
+        <a href="product-detail.html?product=dkk-aqua-max-1200" class="h-56 bg-surface-container relative overflow-hidden block">
+          <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBSFXFaeRybf1Vi8CYbC2yEKXXckg9uz1IRQ2aPOqlwgDZdHnEDp9yKjuKzdHPABS2w252o8Cb44cV91Q42C2enJwHwuBHmWU70f1Cih5CibQ2oRga35X3wYwTu_BMUjoyU9tcIpWW3JYeBDBh-ge8u-igpiffc6VLhDjczGwAMB7GfJEO3S590oxrRkdUythe833_wV3ZdJ0AdBqNyIA9x_gafGO6p4yY36H7Imh2TkCFa4DraU1Nx4YUpsI_qJ4umD_0ZPyzJjDa2"
+            alt="DKK-Aqua Max 1200" class="w-full h-full object-cover opacity-80 hover:scale-105 transition-transform duration-700"/>
+          <div class="absolute inset-0 bg-gradient-to-t from-[#060e1e] to-transparent"></div>
+          <div class="absolute top-4 left-4 glass-panel px-3 py-1 rounded-full flex items-center gap-2">
+            <div class="w-2 h-2 bg-outline rounded-full"></div>
+            <span class="font-label-sm text-label-sm text-on-surface i18n" data-tr="Standart" data-en="Standard">Standart</span>
+          </div>
+        </a>
+        <div class="p-6 flex flex-col flex-grow gap-4">
+          <div>
+            <a href="product-detail.html?product=dkk-aqua-max-1200" class="hover:text-primary transition-colors block">
+              <h3 class="font-headline-md text-headline-md text-on-surface mb-2">DKK-Aqua Max 1200</h3>
+            </a>
+            <p class="font-body-md text-body-md text-on-surface-variant line-clamp-2 i18n"
+              data-tr="Zorlu üretim ortamlarında kesintisiz çalışma için optimize edilmiş gelişmiş sıcak su üretim sistemi."
+              data-en="Advanced hot water generation system optimized for continuous operation in demanding manufacturing settings.">
+              Zorlu üretim ortamlarında kesintisiz çalışma için optimize edilmiş gelişmiş sıcak su üretim sistemi.
+            </p>
+          </div>
+          <div class="grid grid-cols-2 gap-4 py-4 border-y border-outline-variant/20 mt-auto">
+            <div>
+              <span class="block font-label-sm text-label-sm text-on-surface-variant mb-1 i18n" data-tr="Kapasite" data-en="Capacity">Kapasite</span>
+              <span class="font-body-lg text-body-lg text-primary font-semibold">1.200 kW</span>
+            </div>
+            <div>
+              <span class="block font-label-sm text-label-sm text-on-surface-variant mb-1 i18n" data-tr="Max Sıcaklık" data-en="Max Temp">Max Sıcaklık</span>
+              <span class="font-body-lg text-body-lg text-on-surface font-semibold">110°C</span>
+            </div>
+          </div>
+          <div class="grid grid-cols-2 gap-3">
+            <div class="glass-panel rounded-lg p-3">
+              <div class="font-label-sm text-label-sm text-on-surface-variant mb-1 i18n" data-tr="Verimlilik" data-en="Efficiency">Verimlilik</div>
+              <div class="font-body-md text-body-md text-on-surface">&gt; 91%</div>
+            </div>
+            <div class="glass-panel rounded-lg p-3">
+              <div class="font-label-sm text-label-sm text-on-surface-variant mb-1 i18n" data-tr="Max Basınç" data-en="Max Pressure">Max Basınç</div>
+              <div class="font-body-md text-body-md text-on-surface">16 Bar</div>
+            </div>
+          </div>
+          <div class="grid grid-cols-2 gap-3 mt-auto">
+            <a href="product-detail.html?product=dkk-aqua-max-1200" class="py-3 border border-secondary text-secondary hover:bg-secondary/10 font-label-sm text-label-sm rounded transition-all flex justify-center items-center gap-1.5 group text-center">
+              <span class="i18n" data-tr="İncele" data-en="Details">İncele</span>
+            </a>
+            <a href="product-detail.html?product=dkk-aqua-max-1200#quote-form-section" class="py-3 bg-secondary text-on-secondary hover:shadow-[0_0_15px_rgba(139,30,45,0.4)] font-label-sm text-label-sm rounded transition-all flex justify-center items-center gap-1.5 group font-semibold text-center">
+              <span class="i18n" data-tr="Teklif Al" data-en="Get Quote">Teklif Al</span>
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Card 3 -->
+      <article class="product-card glass-card rounded-xl overflow-hidden flex flex-col reveal delay-200" data-category="custom" data-name-tr="Özel Mühendislik Çözümü" data-name-en="Custom Engineering Solution">
+        <a href="product-detail.html?product=ozel-muhendislik" class="h-56 bg-surface-container relative overflow-hidden flex items-center justify-center block">
+          <div class="absolute inset-0" style="background-image:radial-gradient(circle at 2px 2px, rgba(184,198,234,0.1) 1px, transparent 0);background-size:24px 24px;"></div>
+          <span class="material-symbols-outlined text-[80px] text-surface-bright/60 icon-filled">precision_manufacturing</span>
+          <div class="absolute inset-0 bg-gradient-to-t from-[#060e1e] to-transparent"></div>
+          <div class="absolute top-4 left-4 glass-panel px-3 py-1 rounded-full flex items-center gap-2">
+            <div class="w-2 h-2 bg-primary rounded-full" style="box-shadow:0 0 8px #b8c6ea;"></div>
+            <span class="font-label-sm text-label-sm text-on-surface i18n" data-tr="Özel Üretim" data-en="Custom Build">Özel Üretim</span>
+          </div>
+        </a>
+        <div class="p-6 flex flex-col flex-grow gap-4">
+          <div>
+            <a href="product-detail.html?product=ozel-muhendislik" class="hover:text-primary transition-colors block">
+              <h3 class="font-headline-md text-headline-md text-on-surface mb-2 i18n" data-tr="Özel Mühendislik Çözümü" data-en="Custom Engineering Solution">Özel Mühendislik Çözümü</h3>
+            </a>
+            <p class="font-body-md text-body-md text-on-surface-variant line-clamp-2 i18n"
+              data-tr="Özelleşmiş endüstriyel süreçler için kesin müşteri spesifikasyonlarına göre tasarlanmış termal sistemler."
+              data-en="Tailor-made thermal systems designed to precise client specifications for specialized industrial processes.">
+              Özelleşmiş endüstriyel süreçler için kesin müşteri spesifikasyonlarına göre tasarlanmış termal sistemler.
+            </p>
+          </div>
+          <div class="grid grid-cols-2 gap-4 py-4 border-y border-outline-variant/20 mt-auto">
+            <div>
+              <span class="block font-label-sm text-label-sm text-on-surface-variant mb-1 i18n" data-tr="Kapasite" data-en="Capacity">Kapasite</span>
+              <span class="font-body-lg text-body-lg text-primary font-semibold i18n" data-tr="Değişken" data-en="Variable">Değişken</span>
+            </div>
+            <div>
+              <span class="block font-label-sm text-label-sm text-on-surface-variant mb-1 i18n" data-tr="Süre" data-en="Timeline">Süre</span>
+              <span class="font-body-lg text-body-lg text-on-surface font-semibold i18n" data-tr="Projeye Göre" data-en="Project Based">Projeye Göre</span>
+            </div>
+          </div>
+          <div class="grid grid-cols-2 gap-3">
+            <div class="glass-panel rounded-lg p-3">
+              <div class="font-label-sm text-label-sm text-on-surface-variant mb-1 i18n" data-tr="Standart" data-en="Standard">Standart</div>
+              <div class="font-body-md text-body-md text-on-surface">EN/PED</div>
+            </div>
+            <div class="glass-panel rounded-lg p-3">
+              <div class="font-label-sm text-label-sm text-on-surface-variant mb-1">CE</div>
+              <div class="font-body-md text-body-md text-on-surface i18n" data-tr="Sertifikalı" data-en="Certified">Sertifikalı</div>
+            </div>
+          </div>
+          <div class="grid grid-cols-2 gap-3 mt-auto">
+            <a href="product-detail.html?product=ozel-muhendislik" class="py-3 border border-secondary text-secondary hover:bg-secondary/10 font-label-sm text-label-sm rounded transition-all flex justify-center items-center gap-1.5 group text-center">
+              <span class="i18n" data-tr="İncele" data-en="Details">İncele</span>
+            </a>
+            <a href="product-detail.html?product=ozel-muhendislik#quote-form-section" class="py-3 bg-secondary text-on-secondary hover:shadow-[0_0_15px_rgba(139,30,45,0.4)] font-label-sm text-label-sm rounded transition-all flex justify-center items-center gap-1.5 group font-semibold text-center">
+              <span class="i18n" data-tr="Teklif Al" data-en="Get Quote">Teklif Al</span>
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Card 4 -->
+      <article class="product-card glass-card rounded-xl overflow-hidden flex flex-col reveal" data-category="solid" data-name-tr="DKK-Stoker Pro 800" data-name-en="DKK-Stoker Pro 800">
+        <a href="product-detail.html?product=dkk-stoker-pro-800" class="h-56 bg-surface-container relative overflow-hidden block">
+          <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCdYYIx90DGptMoyzRPscUg4LZ1vL6YNYoVwI_CCPzBCTyqP61T-aArazC-aXhoKUTb9mb8UyL9yeFZtdEmWX8sd-LBW9PT4Qc7kIF2i_tMUhr_TxblM3at6n5lpvttGTq8YnfzMvijBkmsXFrcTW6lgEVTxPTaEVdW3JXlw33UvMiAU3pL9aPyADQzL27KOjPgYjNQroSZB0lgMPou-oCoHwiK9fUsoZmvJeD5dwe_DkpWntbZaBlJg0E9ff-06DCvLCZah8Bcvwrb"
+            alt="DKK-Stoker Pro 800" class="w-full h-full object-cover opacity-80 hover:scale-105 transition-transform duration-700"/>
+          <div class="absolute inset-0 bg-gradient-to-t from-[#060e1e] to-transparent"></div>
+          <div class="absolute top-4 left-4 glass-panel px-3 py-1 rounded-full flex items-center gap-2">
+            <div class="w-2 h-2 bg-secondary rounded-full animate-pulse-glow"></div>
+            <span class="font-label-sm text-label-sm text-on-surface i18n" data-tr="Yeni Model" data-en="New Model">Yeni Model</span>
+          </div>
+        </a>
+        <div class="p-6 flex flex-col flex-grow gap-4">
+          <div>
+            <a href="product-detail.html?product=dkk-stoker-pro-800" class="hover:text-primary transition-colors block">
+              <h3 class="font-headline-md text-headline-md text-on-surface mb-2">DKK-Stoker Pro 800</h3>
+            </a>
+            <p class="font-body-md text-body-md text-on-surface-variant line-clamp-2 i18n"
+              data-tr="Tam otomatik stoker sistemi ve gelişmiş yanma kontrolü ile yüksek performanslı biyokütle kazanı."
+              data-en="High-performance biomass boiler with fully automatic stoker system and advanced combustion control.">
+              Tam otomatik stoker sistemi ve gelişmiş yanma kontrolü ile yüksek performanslı biyokütle kazanı.
+            </p>
+          </div>
+          <div class="grid grid-cols-2 gap-4 py-4 border-y border-outline-variant/20 mt-auto">
+            <div>
+              <span class="block font-label-sm text-label-sm text-on-surface-variant mb-1 i18n" data-tr="Kapasite" data-en="Capacity">Kapasite</span>
+              <span class="font-body-lg text-body-lg text-primary font-semibold">800 kW</span>
+            </div>
+            <div>
+              <span class="block font-label-sm text-label-sm text-on-surface-variant mb-1 i18n" data-tr="Verimlilik" data-en="Efficiency">Verimlilik</span>
+              <span class="font-body-lg text-body-lg text-on-surface font-semibold">&gt; 92%</span>
+            </div>
+          </div>
+          <div class="grid grid-cols-2 gap-3">
+            <div class="glass-panel rounded-lg p-3">
+              <div class="font-label-sm text-label-sm text-on-surface-variant mb-1 i18n" data-tr="Yakıt" data-en="Fuel">Yakıt</div>
+              <div class="font-body-md text-body-md text-on-surface i18n" data-tr="Biyokütle" data-en="Biomass">Biyokütle</div>
+            </div>
+            <div class="glass-panel rounded-lg p-3">
+              <div class="font-label-sm text-label-sm text-on-surface-variant mb-1 i18n" data-tr="Max Basınç" data-en="Max Pressure">Max Basınç</div>
+              <div class="font-body-md text-body-md text-on-surface">12 Bar</div>
+            </div>
+          </div>
+          <div class="grid grid-cols-2 gap-3 mt-auto">
+            <a href="product-detail.html?product=dkk-stoker-pro-800" class="py-3 border border-secondary text-secondary hover:bg-secondary/10 font-label-sm text-label-sm rounded transition-all flex justify-center items-center gap-1.5 group text-center">
+              <span class="i18n" data-tr="İncele" data-en="Details">İncele</span>
+            </a>
+            <a href="product-detail.html?product=dkk-stoker-pro-800#quote-form-section" class="py-3 bg-secondary text-on-secondary hover:shadow-[0_0_15px_rgba(139,30,45,0.4)] font-label-sm text-label-sm rounded transition-all flex justify-center items-center gap-1.5 group font-semibold text-center">
+              <span class="i18n" data-tr="Teklif Al" data-en="Get Quote">Teklif Al</span>
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Card 5 -->
+      <article class="product-card glass-card rounded-xl overflow-hidden flex flex-col reveal delay-100" data-category="water" data-name-tr="DKK-Termo Elite 2000" data-name-en="DKK-Termo Elite 2000">
+        <a href="product-detail.html?product=dkk-termo-elite-2000" class="h-56 bg-surface-container relative overflow-hidden block">
+          <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuDd75ws6OuodYzZvp71P2lZbsTuxVF_BdKGCfugSDhzSOa8P5SK1K20m-x_D0yv4fGmMCp19N7hFyIDEKK9D0JpM_Kv7q7GDNRtdyiJ7cxyYt2XGi8XmdX_3bVv1UAo7Kx_Trrl7FrYdtTwKwJBPhlwbTPCfoWU2G7jRdEwghrwVBvsL9CXZPacvqKawly6PoO1lUGjO9A3cb2bTSu_lSxHvLUGwRGrCD0Nc0Ncd9ytJMOUxaEW6vRr50-KD59Dv6xcW7vF4Bcg6oqs"
+            alt="DKK-Termo Elite 2000" class="w-full h-full object-cover opacity-80 hover:scale-105 transition-transform duration-700"/>
+          <div class="absolute inset-0 bg-gradient-to-t from-[#060e1e] to-transparent"></div>
+          <div class="absolute top-4 left-4 glass-panel px-3 py-1 rounded-full flex items-center gap-2">
+            <div class="w-2 h-2 bg-primary rounded-full" style="box-shadow:0 0 8px #b8c6ea;"></div>
+            <span class="font-label-sm text-label-sm text-on-surface i18n" data-tr="Premium" data-en="Premium">Premium</span>
+          </div>
+        </a>
+        <div class="p-6 flex flex-col flex-grow gap-4">
+          <div>
+            <a href="product-detail.html?product=dkk-termo-elite-2000" class="hover:text-primary transition-colors block">
+              <h3 class="font-headline-md text-headline-md text-on-surface mb-2">DKK-Termo Elite 2000</h3>
+            </a>
+            <p class="font-body-md text-body-md text-on-surface-variant line-clamp-2 i18n"
+              data-tr="Sürekli basınçlı sıcak su üretimi için tasarlanmış yüksek kapasiteli endüstriyel termal sistem."
+              data-en="High-capacity industrial thermal system designed for continuous pressurized hot water production.">
+              Sürekli basınçlı sıcak su üretimi için tasarlanmış yüksek kapasiteli endüstriyel termal sistem.
+            </p>
+          </div>
+          <div class="grid grid-cols-2 gap-4 py-4 border-y border-outline-variant/20 mt-auto">
+            <div>
+              <span class="block font-label-sm text-label-sm text-on-surface-variant mb-1 i18n" data-tr="Kapasite" data-en="Capacity">Kapasite</span>
+              <span class="font-body-lg text-body-lg text-primary font-semibold">2.000 kW</span>
+            </div>
+            <div>
+              <span class="block font-label-sm text-label-sm text-on-surface-variant mb-1 i18n" data-tr="Max Sıcaklık" data-en="Max Temp">Max Sıcaklık</span>
+              <span class="font-body-lg text-body-lg text-on-surface font-semibold">130°C</span>
+            </div>
+          </div>
+          <div class="grid grid-cols-2 gap-3">
+            <div class="glass-panel rounded-lg p-3">
+              <div class="font-label-sm text-label-sm text-on-surface-variant mb-1 i18n" data-tr="Verimlilik" data-en="Efficiency">Verimlilik</div>
+              <div class="font-body-md text-body-md text-on-surface">&gt; 93%</div>
+            </div>
+            <div class="glass-panel rounded-lg p-3">
+              <div class="font-label-sm text-label-sm text-on-surface-variant mb-1 i18n" data-tr="Max Basınç" data-en="Max Pressure">Max Basınç</div>
+              <div class="font-body-md text-body-md text-on-surface">20 Bar</div>
+            </div>
+          </div>
+          <div class="grid grid-cols-2 gap-3 mt-auto">
+            <a href="product-detail.html?product=dkk-termo-elite-2000" class="py-3 border border-secondary text-secondary hover:bg-secondary/10 font-label-sm text-label-sm rounded transition-all flex justify-center items-center gap-1.5 group text-center">
+              <span class="i18n" data-tr="İncele" data-en="Details">İncele</span>
+            </a>
+            <a href="product-detail.html?product=dkk-termo-elite-2000#quote-form-section" class="py-3 bg-secondary text-on-secondary hover:shadow-[0_0_15px_rgba(139,30,45,0.4)] font-label-sm text-label-sm rounded transition-all flex justify-center items-center gap-1.5 group font-semibold text-center">
+              <span class="i18n" data-tr="Teklif Al" data-en="Get Quote">Teklif Al</span>
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Card 6 -->
+      <article class="product-card glass-card rounded-xl overflow-hidden flex flex-col reveal delay-200" data-category="custom" data-name-tr="DKK-Endüstri Master" data-name-en="DKK-Industry Master">
+        <a href="product-detail.html?product=dkk-endustri-master" class="h-56 bg-surface-container relative overflow-hidden flex items-center justify-center block">
+          <div class="absolute inset-0" style="background:linear-gradient(135deg, rgba(139,30,45,0.2) 0%, rgba(10,26,53,0.8) 100%);"></div>
+          <span class="material-symbols-outlined text-[80px] text-secondary/60 icon-filled">factory</span>
+          <div class="absolute inset-0 bg-gradient-to-t from-[#060e1e] to-transparent"></div>
+          <div class="absolute top-4 left-4 glass-panel px-3 py-1 rounded-full flex items-center gap-2">
+            <div class="w-2 h-2 bg-secondary rounded-full animate-pulse-glow"></div>
+            <span class="font-label-sm text-label-sm text-on-surface i18n" data-tr="Endüstriyel" data-en="Industrial">Endüstriyel</span>
+          </div>
+        </a>
+        <div class="p-6 flex flex-col flex-grow gap-4">
+          <div>
+            <a href="product-detail.html?product=dkk-endustri-master" class="hover:text-primary transition-colors block">
+              <h3 class="font-headline-md text-headline-md text-on-surface mb-2 i18n" data-tr="DKK-Endüstri Master" data-en="DKK-Industry Master">DKK-Endüstri Master</h3>
+            </a>
+            <p class="font-body-md text-body-md text-on-surface-variant line-clamp-2 i18n"
+              data-tr="Ağır endüstriyel tesisler için 24/7 kesintisiz çalışmaya optimize edilmiş büyük kapasiteli kompakt sistem."
+              data-en="Large-capacity compact system optimized for 24/7 continuous operation for heavy industrial facilities.">
+              Ağır endüstriyel tesisler için 24/7 kesintisiz çalışmaya optimize edilmiş büyük kapasiteli kompakt sistem.
+            </p>
+          </div>
+          <div class="grid grid-cols-2 gap-4 py-4 border-y border-outline-variant/20 mt-auto">
+            <div>
+              <span class="block font-label-sm text-label-sm text-on-surface-variant mb-1 i18n" data-tr="Kapasite" data-en="Capacity">Kapasite</span>
+              <span class="font-body-lg text-body-lg text-primary font-semibold">5+ MW</span>
+            </div>
+            <div>
+              <span class="block font-label-sm text-label-sm text-on-surface-variant mb-1 i18n" data-tr="Çalışma" data-en="Operation">Çalışma</span>
+              <span class="font-body-lg text-body-lg text-on-surface font-semibold">24/7</span>
+            </div>
+          </div>
+          <div class="grid grid-cols-2 gap-3">
+            <div class="glass-panel rounded-lg p-3">
+              <div class="font-label-sm text-label-sm text-on-surface-variant mb-1 i18n" data-tr="Standart" data-en="Standard">Standart</div>
+              <div class="font-body-md text-body-md text-on-surface">EN/PED</div>
+            </div>
+            <div class="glass-panel rounded-lg p-3">
+              <div class="font-label-sm text-label-sm text-on-surface-variant mb-1 i18n" data-tr="Yakıt" data-en="Fuel">Yakıt</div>
+              <div class="font-body-md text-body-md text-on-surface i18n" data-tr="Çok Yakıtlı" data-en="Multi-fuel">Çok Yakıtlı</div>
+            </div>
+          </div>
+          <div class="grid grid-cols-2 gap-3 mt-auto">
+            <a href="product-detail.html?product=dkk-endustri-master" class="py-3 border border-secondary text-secondary hover:bg-secondary/10 font-label-sm text-label-sm rounded transition-all flex justify-center items-center gap-1.5 group text-center">
+              <span class="i18n" data-tr="İncele" data-en="Details">İncele</span>
+            </a>
+            <a href="product-detail.html?product=dkk-endustri-master#quote-form-section" class="py-3 bg-secondary text-on-secondary hover:shadow-[0_0_15px_rgba(139,30,45,0.4)] font-label-sm text-label-sm rounded transition-all flex justify-center items-center gap-1.5 group font-semibold text-center">
+              <span class="i18n" data-tr="Teklif Al" data-en="Get Quote">Teklif Al</span>
+            </a>
+          </div>
+        </div>
+      </article>
+
+    </div>
+
+    <!-- No results message -->
+    <div id="no-results" class="hidden text-center py-20">
+      <span class="material-symbols-outlined text-[60px] text-on-surface-variant/40 mb-4 block icon-filled">search_off</span>
+      <p class="font-body-lg text-body-lg text-on-surface-variant i18n" data-tr="Sonuç bulunamadı." data-en="No results found.">Sonuç bulunamadı.</p>
+    </div>
+  </section>
+
+</main>
+
+<!-- Footer -->
+<footer class="w-full pt-16 pb-8 bg-surface-container-lowest border-t border-secondary-container/20">
+  <div class="max-w-[1440px] mx-auto px-5 md:px-16">
+    <div class="grid grid-cols-1 md:grid-cols-4 gap-10 mb-12">
+      <div class="md:col-span-2">
+        <div class="flex items-center gap-2 mb-4">
+          <div class="w-9 h-9 bg-secondary-container rounded flex items-center justify-center"><span class="material-symbols-outlined text-secondary icon-filled text-[20px]">local_fire_department</span></div>
+          <span class="font-headline-md text-headline-md font-black text-on-surface">Doğa Kalorifer Kazan</span>
+        </div>
+        <p class="font-body-md text-body-md text-on-surface-variant max-w-xs i18n" data-tr="Mühendislik Gücü." data-en="Engineering Force.">Mühendislik Gücü.</p>
+      </div>
+      <div>
+        <h4 class="font-label-sm text-label-sm text-on-surface uppercase tracking-widest mb-4 i18n" data-tr="Sayfalar" data-en="Pages">Sayfalar</h4>
+        <div class="flex flex-col gap-3">
+          <a href="index.html" class="font-body-md text-body-md text-on-surface-variant hover:text-secondary transition-colors i18n" data-tr="Ana Sayfa" data-en="Home">Ana Sayfa</a>
+          <a href="production.html" class="font-body-md text-body-md text-on-surface-variant hover:text-secondary transition-colors i18n" data-tr="Üretim" data-en="Production">Üretim</a>
+          <a href="about.html" class="font-body-md text-body-md text-on-surface-variant hover:text-secondary transition-colors i18n" data-tr="Hakkımızda" data-en="About">Hakkımızda</a>
+          <a href="references.html" class="font-body-md text-body-md text-on-surface-variant hover:text-secondary transition-colors i18n" data-tr="Referanslar" data-en="References">Referanslar</a>
+        </div>
+      </div>
+      <div>
+        <h4 class="font-label-sm text-label-sm text-on-surface uppercase tracking-widest mb-4 i18n" data-tr="Yasal" data-en="Legal">Yasal</h4>
+        <div class="flex flex-col gap-3">
+          <a href="#" class="font-body-md text-body-md text-on-surface-variant hover:text-secondary transition-colors i18n" data-tr="Gizlilik Politikası" data-en="Privacy Policy">Gizlilik Politikası</a>
+          <a href="#" class="font-body-md text-body-md text-on-surface-variant hover:text-secondary transition-colors i18n" data-tr="ISO Sertifikaları" data-en="ISO Certificates">ISO Sertifikaları</a>
+        </div>
+      </div>
+    </div>
+    <div class="border-t border-outline-variant/20 pt-8">
+      <p class="font-label-sm text-label-sm text-on-surface-variant/60 i18n" data-tr="© 2024 Doğa Kalorifer Kazan. Tüm hakları saklıdır." data-en="© 2024 Doğa Kalorifer Kazan. All rights reserved.">© 2024 Doğa Kalorifer Kazan. Tüm hakları saklıdır.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- FABs -->
+<div class="fixed bottom-8 right-6 z-50 flex flex-col gap-3 items-end">
+  <a href="https://wa.me/905550000000" target="_blank" class="bg-surface-container-high text-on-surface rounded-full p-4 border border-outline-variant/50 hover:bg-secondary-container hover:scale-110 transition-all duration-300 flex items-center justify-center shadow-lg"><span class="material-symbols-outlined icon-filled">chat</span></a>
+  <a href="tel:+905550000000" class="bg-surface-container-high text-on-surface rounded-full p-4 border border-outline-variant/50 hover:bg-secondary-container hover:scale-110 transition-all duration-300 flex items-center justify-center shadow-lg"><span class="material-symbols-outlined icon-filled">call</span></a>
+  <button onclick="window.scrollTo({top:0,behavior:'smooth'})" class="bg-secondary-container text-on-surface rounded-full p-4 hover:scale-110 transition-all duration-300 flex items-center justify-center shadow-lg"><span class="material-symbols-outlined icon-filled">arrow_upward</span></button>
+</div>
+
+<script src="shared.js"></script>
+<script>
+  let activeFilter = 'all';
+
+  function setFilter(category) {
+    activeFilter = category;
+    document.querySelectorAll('.filter-btn').forEach(btn => {
+      btn.classList.remove('active', 'bg-secondary', 'text-on-secondary', 'border-secondary');
+      btn.classList.add('bg-transparent', 'text-on-surface-variant', 'border-outline-variant/50');
+    });
+    const activeBtn = document.querySelector(`.filter-btn[onclick="setFilter('${category}')"]`);
+    if (activeBtn) {
+      activeBtn.classList.add('bg-secondary', 'text-on-secondary', 'border-secondary');
+      activeBtn.classList.remove('bg-transparent', 'text-on-surface-variant', 'border-outline-variant/50');
+    }
+    filterProducts(document.getElementById('search-input').value);
+  }
+
+  function filterProducts(searchTerm = '') {
+    const cards = document.querySelectorAll('#product-grid article');
+    let visible = 0;
+    const lang = localStorage.getItem('lang') || 'tr';
+    cards.forEach(card => {
+      const cat = card.dataset.category;
+      const name = card.dataset['name' + (lang === 'tr' ? 'Tr' : 'En')] || '';
+      const matchCat = activeFilter === 'all' || cat === activeFilter;
+      const matchSearch = !searchTerm || name.toLowerCase().includes(searchTerm.toLowerCase());
+      if (matchCat && matchSearch) {
+        card.style.display = '';
+        visible++;
+      } else {
+        card.style.display = 'none';
+      }
+    });
+    document.getElementById('no-results').classList.toggle('hidden', visible > 0);
+  }
+</script>
+</body>
+</html>
